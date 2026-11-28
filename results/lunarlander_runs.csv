@@ -1,0 +1,2 @@
+attempt,where,num_episodes,lr,gamma,buffer_size,batch_size,update_target_every,epsilon_start,epsilon_min,epsilon_decay,episodes_run,start_avg50,final_avg50,best_avg50,best_avg50_episode,runtime_min,notes
+1,notebook,800,0.0005,0.99,100000,64,1000,1.0,0.01,0.995,800,-154.7,255.1,265.2,552,18.7,starting config

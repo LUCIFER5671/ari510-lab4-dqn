@@ -52,4 +52,23 @@ Videos are greedy (epsilon = 0) episodes recorded during training. I looked at f
 
 Seed 1 shows the same pattern: its 20-episode average drops from **378.8 at episode 450 to 94.7 at episode 543**, then recovers to **390.2 by episode 593**. Both runs collapse at nearly the same point in training.
 
-**Possible explanation (for the report's question 3).** By episode ~450 the agent is surviving 500 steps an episode, so the 10,000-transition replay buffer holds only about the last 20 episodes, and nearly all of it is "pole upright, everything fine" states. There are almost no examples of the pole falling left in it, so the network stops being trained on what to do when things go wrong, and its Q-values for those states drift (it "forgets" them). The target network is copied from the online network every 500 steps (about once per episode at this stage), so any error in the online network quickly becomes the target it trains toward, which can amplify it. Then a few unlucky states (helped by the 10% random actions) lead to failures the network no longer knows how to handle, and it collapses. The failures themselves then refill the buffer with "falling" examples, which is why it recovers within ~20-50 episodes. This is a known issue with DQN on CartPole with a small buffer and a fixed learning rate, sometimes called catastrophic forgetting.
+**Explanation (for the report's question 3).** Once the agent does well, the 10,000-transition replay buffer fills with near-perfect episodes, and the failure transitions (`terminated=True`, the pole actually falling) get pushed out. A 500-step episode ends on the time limit, which the code stores as `terminated=False`, so a perfect episode adds no failures at all. With no failures left to learn from, the Q-values for risky states (pole leaning, cart near an edge) drift upward unchecked: nothing in the buffer says those states lead to the end of the episode. Each target-network sync (every 500 steps) then bakes those inflated values into the targets the network trains toward. Performance collapses until new failures refill the buffer.
+
+The seed-0 numbers fit this closely. Counting backwards 10,000 steps from each point gives what's in the buffer (one failure transition per episode under 500):
+
+| After episode | Buffer holds episodes | `terminated=True` transitions in the buffer |
+|---|---|---|
+| 419 | 393-419 (27 episodes) | 13 of 10,000 |
+| 439 | 418-439 (22 episodes) | 3 of 10,000 |
+| **459** (just before the collapse) | 439-459 (21 episodes) | **1 of 10,000** |
+| 470 (collapsing) | 441-470 | 12 |
+| 500 | 454-500 | 42 |
+| **549** (bottom, 20-ep avg 132.4) | 492-549 (58 episodes) | **58** |
+| 571 (recovered, 20-ep avg 436.1) | 546-571 | 11 |
+
+- **Before:** During the 23-of-25 perfect stretch (episodes 435-459, 11,907 steps), the buffer's failure count fell to a single transition, and the target network was synced about 23 times with no failures to correct the values being copied.
+- **Collapse:** It started at episode 460, right after the buffer ran out of failures.
+- **Refill:** The failures during the slump (159, 109, 143, 74, 33, ...) refilled the buffer to 58 failure transitions by episode 549.
+- **Recovery:** With failures to learn from again, the 20-episode average recovered to 436.1 by episode 571, at which point the failures began washing out again (11 left).
+
+This is a known weakness of DQN with a small replay buffer, sometimes called catastrophic forgetting.
