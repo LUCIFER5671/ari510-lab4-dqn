@@ -70,3 +70,7 @@
 - Replaced the Section 6 placeholder in `report/Lab4_Report.md` with my generative AI use statement (Option B, structured table covering planning, coding, analysis and report writing). Rebuilt the PDF: now 9 pages, with the statement table whole on the last page and nothing outside the margins.
 - Edited my AI use statement (planning row and report-writing row) and rebuilt the PDF (still 9 pages).
 - Fixed typos in my AI use statement and added the repository link to the top of the report; rebuilt the PDF (9 pages, link clickable).
+
+## 2026-11-28: AI use log
+
+- Made `ai-log/AI_Log.pdf` (5 pages; source `ai-log/AI_Log.md`): my AI use statement plus a step-by-step log of the Claude Code session (what I asked for, what it did, problems, my decisions, and the commit for each step). `scripts/build_report.py` now builds either document (`report` or `ailog`). While generalizing it I found that it failed with relative output paths (Edge needs absolute paths), so it now converts them; the report still builds to the same 9 pages with all 3 figures.

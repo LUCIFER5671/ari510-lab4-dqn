@@ -2,7 +2,8 @@
 
 Markdown -> HTML (python-markdown, print CSS) -> PDF (Microsoft Edge headless), then render each PDF page
 to a PNG (PyMuPDF) so the layout can be checked.
-Usage (repo root):  .venv/Scripts/python scripts/build_report.py [png_out_dir]
+Usage (repo root):  .venv/Scripts/python scripts/build_report.py [report|ailog] [png_out_dir]
+  report -> report/Lab4_Report.pdf (default);  ailog -> ai-log/AI_Log.pdf
 """
 import os
 import subprocess
@@ -44,16 +45,19 @@ figcaption { font-size: 9pt; color: #333; margin-top: 0.3em; }
 """
 
 
-def main(png_dir=None):
-    body = markdown.markdown(open(MD, encoding="utf-8").read(), extensions=["tables", "md_in_html"])
-    html = (f'<!doctype html><html><head><meta charset="utf-8"><title>ARI 510 Lab 4 Report</title>'
+def build(md_path, pdf_path, title, png_dir=None):
+    md_path, pdf_path = os.path.abspath(md_path), os.path.abspath(pdf_path)   # Edge needs absolute paths
+    html_path = os.path.splitext(pdf_path)[0] + ".html"
+    body = markdown.markdown(open(md_path, encoding="utf-8").read(), extensions=["tables", "md_in_html"])
+    html = (f'<!doctype html><html><head><meta charset="utf-8"><title>{title}</title>'
             f"<style>{CSS}</style></head><body>{body}</body></html>")
-    open(HTML, "w", encoding="utf-8").write(html)
+    open(html_path, "w", encoding="utf-8").write(html)
     subprocess.run([EDGE, "--headless", "--disable-gpu", "--no-pdf-header-footer",
-                    f"--print-to-pdf={PDF}", "file:///" + HTML.replace("\\", "/")],
+                    f"--print-to-pdf={pdf_path}", "file:///" + html_path.replace("\\", "/")],
                    check=True, capture_output=True, timeout=120)
-    doc = pymupdf.open(PDF)
-    print(f"built {PDF}: {doc.page_count} pages")
+    os.remove(html_path)   # intermediate file
+    doc = pymupdf.open(pdf_path)
+    print(f"built {pdf_path}: {doc.page_count} pages")
     if png_dir:
         os.makedirs(png_dir, exist_ok=True)
         for i, page in enumerate(doc):
@@ -61,5 +65,14 @@ def main(png_dir=None):
         print("pages rendered to", png_dir)
 
 
+DOCS = {
+    "report": (MD, PDF, "ARI 510 Lab 4 Report"),
+    "ailog": (os.path.join(REPO_ROOT, "ai-log", "AI_Log.md"), os.path.join(REPO_ROOT, "ai-log", "AI_Log.pdf"),
+              "ARI 510 Lab 4 AI Use Log"),
+}
+
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else None)
+    # usage: build_report.py [report|ailog] [png_out_dir]   (default: report)
+    args = sys.argv[1:]
+    which = args.pop(0) if args and args[0] in DOCS else "report"
+    build(*DOCS[which], png_dir=args[0] if args else None)

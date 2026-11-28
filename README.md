@@ -51,6 +51,7 @@ results/                Per-episode/per-game scores (CSV), training logs, notes 
 plots/                  Learning curves
 videos/                 Agent videos (mp4)
 report/                 Lab4_Report.md (source) and Lab4_Report.pdf
+ai-log/                 AI_Log.md (source) and AI_Log.pdf: AI use statement and session log
 WORKLOG.md              Dated log of what was tried, what broke, and what was figured out
 ```
 
