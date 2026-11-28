@@ -68,3 +68,4 @@
 ## 2026-11-28: AI use statement added
 
 - Replaced the Section 6 placeholder in `report/Lab4_Report.md` with my generative AI use statement (Option B, structured table covering planning, coding, analysis and report writing). Rebuilt the PDF: now 9 pages, with the statement table whole on the last page and nothing outside the margins.
+- Edited my AI use statement (planning row and report-writing row) and rebuilt the PDF (still 9 pages).
