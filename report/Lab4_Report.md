@@ -104,7 +104,7 @@ My plan allowed up to three configurations, stopping if the first one reached a 
 
 ## 3. Pong
 
-The notebook's Pong settings were used unchanged except for training length: **2,000,000 agent steps** (2.08 h). Pong was trained with `scripts/pong_train.py`, the Part 3 code exported with the algorithm and settings unchanged; only paths, the step count, logging and a `--resume` option were added. `notebooks/pong_local.ipynb` holds the curve and video outputs, so its training cell has no output. The random agent averaged **−19.3** over 3 games, measured at the start of the run. (The notebook's own random-agent cell reran 3 unseeded games when its outputs were saved and got −20.3; this report uses −19.3.)
+The notebook's Pong settings were used unchanged except for training length: **2,000,000 agent steps** (2.08 h). Pong was trained with `scripts/pong_train.py`, the Part 3 code exported with the algorithm and settings unchanged; only paths, the step count, logging and a `--resume` option were added. The checkpoint videos and `plots/pong.png` were made with `scripts/pong_finish.py`. `notebooks/pong_local.ipynb` holds the curve and video outputs, so its training cell has no output. The random agent averaged **−19.3** over 3 games, measured at the start of the run. (The notebook's own random-agent cell reran 3 unseeded games when its outputs were saved and got −20.3; this report uses −19.3.)
 
 <figure>
 <img src="../plots/pong.png" alt="Pong learning curve">
