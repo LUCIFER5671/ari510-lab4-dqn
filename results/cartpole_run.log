@@ -1,0 +1,30 @@
+C:\Users\krosh\ari510-lab4-dqn\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+running cell 3 (02d258bc): import gymnasium as gym
+   Using cuda
+running cell 4 (30909574): def train_cartpole(seed=0,
+running cell 5 (1255a0e7): def plot_runs(runs, title="CartPole DQN", window=20):
+running cell 7 (b4457cff): results = {}
+   IMAGEIO FFMPEG_WRITER WARNING: input image is not divisible by macro_block_size=16, resizing from (600, 400) to (608, 400) to ensure video compatibility with most codecs and players. To prevent resizing, make your input image divisible by the macro_block_size or set the macro_block_size to 1 (risking incompatibility).
+     seed 0, episode 0: avg reward (last 50) = 18.0
+     seed 0, episode 100: avg reward (last 50) = 63.6
+   IMAGEIO FFMPEG_WRITER WARNING: input image is not divisible by macro_block_size=16, resizing from (600, 400) to (608, 400) to ensure video compatibility with most codecs and players. To prevent resizing, make your input image divisible by the macro_block_size or set the macro_block_size to 1 (risking incompatibility).
+     seed 0, episode 200: avg reward (last 50) = 148.9
+     seed 0, episode 300: avg reward (last 50) = 125.3
+   IMAGEIO FFMPEG_WRITER WARNING: input image is not divisible by macro_block_size=16, resizing from (600, 400) to (608, 400) to ensure video compatibility with most codecs and players. To prevent resizing, make your input image divisible by the macro_block_size or set the macro_block_size to 1 (risking incompatibility).
+     seed 0, episode 400: avg reward (last 50) = 257.0
+     seed 0, episode 500: avg reward (last 50) = 238.0
+   IMAGEIO FFMPEG_WRITER WARNING: input image is not divisible by macro_block_size=16, resizing from (600, 400) to (608, 400) to ensure video compatibility with most codecs and players. To prevent resizing, make your input image divisible by the macro_block_size or set the macro_block_size to 1 (risking incompatibility).
+running cell 9 (ce52883c): # Second run: same settings, different seed (no videos)
+   seed 1, episode 0: avg reward (last 50) = 29.0
+     seed 1, episode 100: avg reward (last 50) = 32.8
+     seed 1, episode 200: avg reward (last 50) = 221.1
+     seed 1, episode 300: avg reward (last 50) = 214.5
+     seed 1, episode 400: avg reward (last 50) = 341.3
+     seed 1, episode 500: avg reward (last 50) = 233.2
+running cell 10 (cp-save-results): # Save each seed's per-episode rewards for the report
+   seed 0: saved ../results/cartpole_seed0.csv (600 episodes, last-50 average 386.3)
+   seed 1: saved ../results/cartpole_seed1.csv (600 episodes, last-50 average 231.5)
+saved c:\Users\krosh\ari510-lab4-dqn\notebooks\lab4.ipynb | all 30 cells' code verified unchanged
+exit 0
