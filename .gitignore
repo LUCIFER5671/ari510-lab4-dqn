@@ -12,3 +12,7 @@ __pycache__/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Notebook's own copies of the Pong videos (same as videos/pong_*.mp4) and the raw console log
+results/pong/*.mp4
+results/pong/console.log
