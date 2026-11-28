@@ -74,3 +74,4 @@
 ## 2026-11-28: AI use log
 
 - Made `ai-log/AI_Log.pdf` (5 pages; source `ai-log/AI_Log.md`): my AI use statement plus a step-by-step log of the Claude Code session (what I asked for, what it did, problems, my decisions, and the commit for each step). `scripts/build_report.py` now builds either document (`report` or `ailog`). While generalizing it I found that it failed with relative output paths (Edge needs absolute paths), so it now converts them; the report still builds to the same 9 pages with all 3 figures.
+- Cut the AI log down to just my AI use statement (the same text as Section 6 of the report), with a title and my name; removed the session log. Rebuilt `ai-log/AI_Log.pdf` (1 page).
