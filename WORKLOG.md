@@ -58,3 +58,7 @@
 ## 2026-11-28: README
 
 - Added `README.md` for the public repo: a results summary table, the three learning curves, what each agent learned, the repo layout, setup (CUDA 12.8 torch for the RTX 50-series), how to reproduce each part, and credits (the starter notebook is the course's).
+
+## 2026-11-28: Pong training script added to the submission
+
+- The training cell in `pong_local.ipynb` has no output because Pong was trained by `scripts/pong_train.py` (in a background process, so a 2-hour run wouldn't die with the editor), not inside the notebook. Without the script, a grader has no code showing how the 2M-step run happened, so it's now part of the submission. Added a line to the report's Pong section saying so: the script is the Part 3 code with the algorithm and settings unchanged (only paths, step count, logging and `--resume` added), and the notebook holds the curve and video outputs. Rebuilt the PDF (still 8 pages, nothing outside the margins).
