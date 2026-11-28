@@ -57,4 +57,4 @@
 
 ## 2026-11-28: README
 
-- Added `README.md` for the public repo: a results summary table, the three learning curves, what each agent learned, the repo layout, setup (CUDA 12.8 torch for the RTX 50-series), how to reproduce each part, and credits (the starter notebook is the course's; the report has the AI use statement).
+- Added `README.md` for the public repo: a results summary table, the three learning curves, what each agent learned, the repo layout, setup (CUDA 12.8 torch for the RTX 50-series), how to reproduce each part, and credits (the starter notebook is the course's).

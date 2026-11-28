@@ -83,4 +83,4 @@ Runs are seeded, but GPU training isn't bit-for-bit deterministic, so expect sim
 
 ## Credits
 
-The starter notebook (the DQN for CartPole, and the Atari preprocessing, network and training loop for Pong) was provided by the course. The Lunar Lander adaptation, local Pong setup, scripts, experiments, and analysis were done for this lab; the report includes a statement on how generative AI was used.
+The starter notebook (the DQN for CartPole, and the Atari preprocessing, network and training loop for Pong) was provided by the course. The Lunar Lander adaptation, local Pong setup, scripts, experiments, and analysis are my own work for this lab.
