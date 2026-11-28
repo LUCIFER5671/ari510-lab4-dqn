@@ -1,0 +1,820 @@
+2026-11-28 02:22:56 ======================================================================
+2026-11-28 02:22:56 Start: scripts\pong_train.py | resume=False | device=cuda (NVIDIA GeForce RTX 5060 Laptop GPU)
+2026-11-28 02:22:56 total_steps=2000000 learning_starts=50000 buffer=100000 batch=32 lr=0.0001 gamma=0.99 train_every=4 target_every=1000 eps 1.00->0.01 over 150000 checkpoint_every=100000 run_dir=C:\Users\krosh\ari510-lab4-dqn\results\pong
+2026-11-28 02:22:56 Keep-awake (SetThreadExecutionState): on
+2026-11-28 02:22:56 State shape: (4, 84, 84) uint8 | Actions: 6
+2026-11-28 02:22:58 Random agent scores: [-19.0, -21.0, -18.0] average: -19.33 (2s)
+2026-11-28 02:23:06 step 9,380: avg score (last 10 games) = -20.5, epsilon = 0.94, 1544 steps/sec
+2026-11-28 02:23:12 step 18,312: avg score (last 20 games) = -20.4, epsilon = 0.88, 1428 steps/sec
+2026-11-28 02:23:13 step 19,418: avg score (last 20 games) = -20.4, epsilon = 0.87, 1410 steps/sec
+2026-11-28 02:23:14 step 20,500: avg score (last 20 games) = -20.4, epsilon = 0.86, 1404 steps/sec
+2026-11-28 02:23:15 step 21,319: avg score (last 20 games) = -20.4, epsilon = 0.86, 1396 steps/sec
+2026-11-28 02:23:16 step 22,138: avg score (last 20 games) = -20.4, epsilon = 0.85, 1384 steps/sec
+2026-11-28 02:23:17 step 23,110: avg score (last 20 games) = -20.3, epsilon = 0.85, 1371 steps/sec
+2026-11-28 02:23:17 step 23,932: avg score (last 20 games) = -20.4, epsilon = 0.84, 1363 steps/sec
+2026-11-28 02:23:18 step 24,844: avg score (last 20 games) = -20.4, epsilon = 0.84, 1356 steps/sec
+2026-11-28 02:23:18 progress: step 25,000/2,000,000 (1.2%) | 1352 steps/sec (last 25000) | training=False | games=27 | ETA 0.4 h
+2026-11-28 02:23:19 step 25,774: avg score (last 20 games) = -20.4, epsilon = 0.83, 1346 steps/sec
+2026-11-28 02:23:20 step 26,565: avg score (last 20 games) = -20.5, epsilon = 0.82, 1338 steps/sec
+2026-11-28 02:23:20 step 27,473: avg score (last 20 games) = -20.5, epsilon = 0.82, 1327 steps/sec
+2026-11-28 02:23:21 step 28,452: avg score (last 20 games) = -20.4, epsilon = 0.81, 1320 steps/sec
+2026-11-28 02:23:22 step 29,266: avg score (last 20 games) = -20.4, epsilon = 0.81, 1319 steps/sec
+2026-11-28 02:23:23 step 30,127: avg score (last 20 games) = -20.4, epsilon = 0.80, 1316 steps/sec
+2026-11-28 02:23:23 step 31,055: avg score (last 20 games) = -20.4, epsilon = 0.80, 1309 steps/sec
+2026-11-28 02:23:24 step 31,934: avg score (last 20 games) = -20.4, epsilon = 0.79, 1305 steps/sec
+2026-11-28 02:23:25 step 32,725: avg score (last 20 games) = -20.5, epsilon = 0.78, 1300 steps/sec
+2026-11-28 02:23:26 step 33,641: avg score (last 20 games) = -20.4, epsilon = 0.78, 1297 steps/sec
+2026-11-28 02:23:26 step 34,674: avg score (last 20 games) = -20.4, epsilon = 0.77, 1293 steps/sec
+2026-11-28 02:23:27 step 35,603: avg score (last 20 games) = -20.4, epsilon = 0.77, 1288 steps/sec
+2026-11-28 02:23:28 step 36,575: avg score (last 20 games) = -20.5, epsilon = 0.76, 1284 steps/sec
+2026-11-28 02:23:29 step 37,561: avg score (last 20 games) = -20.6, epsilon = 0.75, 1280 steps/sec
+2026-11-28 02:23:30 step 38,442: avg score (last 20 games) = -20.6, epsilon = 0.75, 1276 steps/sec
+2026-11-28 02:23:30 step 39,199: avg score (last 20 games) = -20.6, epsilon = 0.74, 1272 steps/sec
+2026-11-28 02:23:31 step 39,980: avg score (last 20 games) = -20.6, epsilon = 0.74, 1270 steps/sec
+2026-11-28 02:23:32 step 40,933: avg score (last 20 games) = -20.6, epsilon = 0.73, 1265 steps/sec
+2026-11-28 02:23:33 step 41,931: avg score (last 20 games) = -20.5, epsilon = 0.72, 1261 steps/sec
+2026-11-28 02:23:34 step 42,941: avg score (last 20 games) = -20.4, epsilon = 0.72, 1256 steps/sec
+2026-11-28 02:23:35 step 43,899: avg score (last 20 games) = -20.4, epsilon = 0.71, 1249 steps/sec
+2026-11-28 02:23:36 step 44,767: avg score (last 20 games) = -20.4, epsilon = 0.70, 1242 steps/sec
+2026-11-28 02:23:37 step 45,713: avg score (last 20 games) = -20.4, epsilon = 0.70, 1236 steps/sec
+2026-11-28 02:23:37 step 46,614: avg score (last 20 games) = -20.5, epsilon = 0.69, 1233 steps/sec
+2026-11-28 02:23:38 step 47,390: avg score (last 20 games) = -20.5, epsilon = 0.69, 1231 steps/sec
+2026-11-28 02:23:39 step 48,343: avg score (last 20 games) = -20.5, epsilon = 0.68, 1227 steps/sec
+2026-11-28 02:23:40 step 49,184: avg score (last 20 games) = -20.4, epsilon = 0.68, 1224 steps/sec
+2026-11-28 02:23:41 step 49,994: avg score (last 20 games) = -20.4, epsilon = 0.67, 1221 steps/sec
+2026-11-28 02:23:41 progress: step 50,000/2,000,000 (2.5%) | 1112 steps/sec (last 25000) | training=False | games=55 | ETA 0.5 h
+2026-11-28 02:23:44 step 50,811: avg score (last 20 games) = -20.4, epsilon = 0.66, 1156 steps/sec
+2026-11-28 02:23:45 step 51,596: avg score (last 20 games) = -20.5, epsilon = 0.66, 1129 steps/sec
+2026-11-28 02:23:47 step 52,443: avg score (last 20 games) = -20.6, epsilon = 0.65, 1103 steps/sec
+2026-11-28 02:23:49 step 53,399: avg score (last 20 games) = -20.6, epsilon = 0.65, 1077 steps/sec
+2026-11-28 02:23:51 step 54,156: avg score (last 20 games) = -20.6, epsilon = 0.64, 1059 steps/sec
+2026-11-28 02:23:53 step 54,994: avg score (last 20 games) = -20.6, epsilon = 0.64, 1040 steps/sec
+2026-11-28 02:23:55 step 55,913: avg score (last 20 games) = -20.6, epsilon = 0.63, 1019 steps/sec
+2026-11-28 02:23:56 step 56,671: avg score (last 20 games) = -20.6, epsilon = 0.63, 1001 steps/sec
+2026-11-28 02:23:58 step 57,638: avg score (last 20 games) = -20.6, epsilon = 0.62, 981 steps/sec
+2026-11-28 02:24:00 step 58,520: avg score (last 20 games) = -20.6, epsilon = 0.61, 963 steps/sec
+2026-11-28 02:24:02 step 59,338: avg score (last 20 games) = -20.6, epsilon = 0.61, 948 steps/sec
+2026-11-28 02:24:04 step 60,156: avg score (last 20 games) = -20.7, epsilon = 0.60, 935 steps/sec
+2026-11-28 02:24:06 step 60,973: avg score (last 20 games) = -20.8, epsilon = 0.60, 921 steps/sec
+2026-11-28 02:24:08 step 61,833: avg score (last 20 games) = -20.8, epsilon = 0.59, 908 steps/sec
+2026-11-28 02:24:09 step 62,618: avg score (last 20 games) = -20.8, epsilon = 0.59, 897 steps/sec
+2026-11-28 02:24:11 step 63,449: avg score (last 20 games) = -20.8, epsilon = 0.58, 886 steps/sec
+2026-11-28 02:24:13 step 64,257: avg score (last 20 games) = -20.8, epsilon = 0.58, 876 steps/sec
+2026-11-28 02:24:15 step 65,281: avg score (last 20 games) = -20.7, epsilon = 0.57, 863 steps/sec
+2026-11-28 02:24:17 step 66,159: avg score (last 20 games) = -20.7, epsilon = 0.56, 853 steps/sec
+2026-11-28 02:24:19 step 66,978: avg score (last 20 games) = -20.7, epsilon = 0.56, 843 steps/sec
+2026-11-28 02:24:21 step 67,877: avg score (last 20 games) = -20.7, epsilon = 0.55, 833 steps/sec
+2026-11-28 02:24:23 step 68,852: avg score (last 20 games) = -20.6, epsilon = 0.55, 824 steps/sec
+2026-11-28 02:24:25 step 69,812: avg score (last 20 games) = -20.6, epsilon = 0.54, 817 steps/sec
+2026-11-28 02:24:27 step 70,841: avg score (last 20 games) = -20.6, epsilon = 0.53, 807 steps/sec
+2026-11-28 02:24:29 step 71,599: avg score (last 20 games) = -20.6, epsilon = 0.53, 800 steps/sec
+2026-11-28 02:24:31 step 72,481: avg score (last 20 games) = -20.6, epsilon = 0.52, 793 steps/sec
+2026-11-28 02:24:33 step 73,338: avg score (last 20 games) = -20.6, epsilon = 0.52, 785 steps/sec
+2026-11-28 02:24:35 step 74,239: avg score (last 20 games) = -20.6, epsilon = 0.51, 779 steps/sec
+2026-11-28 02:24:37 progress: step 75,000/2,000,000 (3.8%) | 446 steps/sec (last 25000) | training=True | games=83 | ETA 1.2 h
+2026-11-28 02:24:37 step 75,056: avg score (last 20 games) = -20.6, epsilon = 0.50, 773 steps/sec
+2026-11-28 02:24:39 step 76,003: avg score (last 20 games) = -20.6, epsilon = 0.50, 765 steps/sec
+2026-11-28 02:24:41 step 76,840: avg score (last 20 games) = -20.5, epsilon = 0.49, 759 steps/sec
+2026-11-28 02:24:43 step 77,751: avg score (last 20 games) = -20.5, epsilon = 0.49, 752 steps/sec
+2026-11-28 02:24:45 step 78,576: avg score (last 20 games) = -20.5, epsilon = 0.48, 748 steps/sec
+2026-11-28 02:24:46 step 79,355: avg score (last 20 games) = -20.5, epsilon = 0.48, 743 steps/sec
+2026-11-28 02:24:48 step 80,175: avg score (last 20 games) = -20.5, epsilon = 0.47, 739 steps/sec
+2026-11-28 02:24:50 step 81,145: avg score (last 20 games) = -20.6, epsilon = 0.46, 733 steps/sec
+2026-11-28 02:24:52 step 81,965: avg score (last 20 games) = -20.6, epsilon = 0.46, 728 steps/sec
+2026-11-28 02:24:54 step 82,742: avg score (last 20 games) = -20.6, epsilon = 0.45, 724 steps/sec
+2026-11-28 02:24:56 step 83,750: avg score (last 20 games) = -20.6, epsilon = 0.45, 719 steps/sec
+2026-11-28 02:24:59 step 84,831: avg score (last 20 games) = -20.6, epsilon = 0.44, 713 steps/sec
+2026-11-28 02:25:01 step 85,733: avg score (last 20 games) = -20.5, epsilon = 0.43, 707 steps/sec
+2026-11-28 02:25:03 step 86,550: avg score (last 20 games) = -20.6, epsilon = 0.43, 702 steps/sec
+2026-11-28 02:25:05 step 87,471: avg score (last 20 games) = -20.6, epsilon = 0.42, 698 steps/sec
+2026-11-28 02:25:07 step 88,576: avg score (last 20 games) = -20.6, epsilon = 0.42, 693 steps/sec
+2026-11-28 02:25:09 step 89,407: avg score (last 20 games) = -20.5, epsilon = 0.41, 689 steps/sec
+2026-11-28 02:25:12 step 90,468: avg score (last 20 games) = -20.4, epsilon = 0.40, 683 steps/sec
+2026-11-28 02:25:14 step 91,393: avg score (last 20 games) = -20.4, epsilon = 0.40, 679 steps/sec
+2026-11-28 02:25:16 step 92,316: avg score (last 20 games) = -20.4, epsilon = 0.39, 675 steps/sec
+2026-11-28 02:25:18 step 93,129: avg score (last 20 games) = -20.4, epsilon = 0.39, 671 steps/sec
+2026-11-28 02:25:21 step 94,046: avg score (last 20 games) = -20.4, epsilon = 0.38, 667 steps/sec
+2026-11-28 02:25:23 step 95,017: avg score (last 20 games) = -20.5, epsilon = 0.37, 663 steps/sec
+2026-11-28 02:25:25 step 96,057: avg score (last 20 games) = -20.4, epsilon = 0.37, 659 steps/sec
+2026-11-28 02:25:28 step 96,961: avg score (last 20 games) = -20.4, epsilon = 0.36, 655 steps/sec
+2026-11-28 02:25:30 step 97,903: avg score (last 20 games) = -20.4, epsilon = 0.35, 652 steps/sec
+2026-11-28 02:25:32 step 98,725: avg score (last 20 games) = -20.4, epsilon = 0.35, 648 steps/sec
+2026-11-28 02:25:34 step 99,667: avg score (last 20 games) = -20.4, epsilon = 0.34, 645 steps/sec
+2026-11-28 02:25:35 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_100000.pt
+2026-11-28 02:25:35 progress: step 100,000/2,000,000 (5.0%) | 428 steps/sec (last 25000) | training=True | games=111 | ETA 1.2 h
+2026-11-28 02:25:36 step 100,444: avg score (last 20 games) = -20.4, epsilon = 0.34, 642 steps/sec
+2026-11-28 02:25:38 step 101,315: avg score (last 20 games) = -20.4, epsilon = 0.33, 640 steps/sec
+2026-11-28 02:25:40 step 102,152: avg score (last 20 games) = -20.4, epsilon = 0.33, 637 steps/sec
+2026-11-28 02:25:42 step 103,037: avg score (last 20 games) = -20.4, epsilon = 0.32, 633 steps/sec
+2026-11-28 02:25:45 step 103,879: avg score (last 20 games) = -20.4, epsilon = 0.31, 630 steps/sec
+2026-11-28 02:25:46 step 104,716: avg score (last 20 games) = -20.4, epsilon = 0.31, 628 steps/sec
+2026-11-28 02:25:49 step 105,658: avg score (last 20 games) = -20.5, epsilon = 0.30, 626 steps/sec
+2026-11-28 02:25:51 step 106,538: avg score (last 20 games) = -20.6, epsilon = 0.30, 623 steps/sec
+2026-11-28 02:25:53 step 107,480: avg score (last 20 games) = -20.6, epsilon = 0.29, 619 steps/sec
+2026-11-28 02:25:56 step 108,496: avg score (last 20 games) = -20.6, epsilon = 0.28, 614 steps/sec
+2026-11-28 02:26:00 step 109,666: avg score (last 20 games) = -20.6, epsilon = 0.28, 609 steps/sec
+2026-11-28 02:26:02 step 110,543: avg score (last 20 games) = -20.6, epsilon = 0.27, 605 steps/sec
+2026-11-28 02:26:05 step 111,323: avg score (last 20 games) = -20.6, epsilon = 0.27, 602 steps/sec
+2026-11-28 02:26:07 step 112,154: avg score (last 20 games) = -20.6, epsilon = 0.26, 598 steps/sec
+2026-11-28 02:26:10 step 112,989: avg score (last 20 games) = -20.6, epsilon = 0.25, 595 steps/sec
+2026-11-28 02:26:12 step 113,881: avg score (last 20 games) = -20.6, epsilon = 0.25, 591 steps/sec
+2026-11-28 02:26:15 step 114,700: avg score (last 20 games) = -20.6, epsilon = 0.24, 588 steps/sec
+2026-11-28 02:26:18 step 115,826: avg score (last 20 games) = -20.5, epsilon = 0.24, 584 steps/sec
+2026-11-28 02:26:21 step 116,725: avg score (last 20 games) = -20.5, epsilon = 0.23, 581 steps/sec
+2026-11-28 02:26:24 step 117,741: avg score (last 20 games) = -20.4, epsilon = 0.22, 577 steps/sec
+2026-11-28 02:26:26 step 118,616: avg score (last 20 games) = -20.4, epsilon = 0.22, 574 steps/sec
+2026-11-28 02:26:29 step 119,434: avg score (last 20 games) = -20.4, epsilon = 0.21, 571 steps/sec
+2026-11-28 02:26:32 step 120,299: avg score (last 20 games) = -20.4, epsilon = 0.21, 567 steps/sec
+2026-11-28 02:26:34 step 121,183: avg score (last 20 games) = -20.4, epsilon = 0.20, 565 steps/sec
+2026-11-28 02:26:37 step 122,218: avg score (last 20 games) = -20.5, epsilon = 0.19, 562 steps/sec
+2026-11-28 02:26:43 step 123,570: avg score (last 20 games) = -20.4, epsilon = 0.18, 554 steps/sec
+2026-11-28 02:26:48 step 124,852: avg score (last 20 games) = -20.4, epsilon = 0.18, 548 steps/sec
+2026-11-28 02:26:48 progress: step 125,000/2,000,000 (6.2%) | 343 steps/sec (last 25000) | training=True | games=138 | ETA 1.5 h
+2026-11-28 02:26:51 step 125,814: avg score (last 20 games) = -20.3, epsilon = 0.17, 543 steps/sec
+2026-11-28 02:26:55 step 126,729: avg score (last 20 games) = -20.3, epsilon = 0.16, 539 steps/sec
+2026-11-28 02:26:59 step 127,849: avg score (last 20 games) = -20.2, epsilon = 0.16, 535 steps/sec
+2026-11-28 02:27:02 step 128,849: avg score (last 20 games) = -20.2, epsilon = 0.15, 531 steps/sec
+2026-11-28 02:27:06 step 129,691: avg score (last 20 games) = -20.1, epsilon = 0.14, 526 steps/sec
+2026-11-28 02:27:09 step 130,570: avg score (last 20 games) = -20.1, epsilon = 0.14, 523 steps/sec
+2026-11-28 02:27:14 step 131,805: avg score (last 20 games) = -20.0, epsilon = 0.13, 518 steps/sec
+2026-11-28 02:27:18 step 132,884: avg score (last 20 games) = -19.9, epsilon = 0.12, 514 steps/sec
+2026-11-28 02:27:23 step 134,151: avg score (last 20 games) = -20.0, epsilon = 0.11, 510 steps/sec
+2026-11-28 02:27:27 step 135,278: avg score (last 20 games) = -20.0, epsilon = 0.11, 506 steps/sec
+2026-11-28 02:27:32 step 136,531: avg score (last 20 games) = -20.1, epsilon = 0.10, 501 steps/sec
+2026-11-28 02:27:36 step 137,621: avg score (last 20 games) = -20.1, epsilon = 0.09, 497 steps/sec
+2026-11-28 02:27:40 step 138,748: avg score (last 20 games) = -20.1, epsilon = 0.08, 494 steps/sec
+2026-11-28 02:27:45 step 139,972: avg score (last 20 games) = -20.1, epsilon = 0.08, 491 steps/sec
+2026-11-28 02:27:48 step 140,884: avg score (last 20 games) = -20.1, epsilon = 0.07, 489 steps/sec
+2026-11-28 02:27:52 step 141,965: avg score (last 20 games) = -20.1, epsilon = 0.06, 486 steps/sec
+2026-11-28 02:27:55 step 142,891: avg score (last 20 games) = -20.1, epsilon = 0.06, 483 steps/sec
+2026-11-28 02:27:59 step 143,839: avg score (last 20 games) = -20.1, epsilon = 0.05, 481 steps/sec
+2026-11-28 02:28:03 step 145,032: avg score (last 20 games) = -20.1, epsilon = 0.04, 478 steps/sec
+2026-11-28 02:28:07 step 145,989: avg score (last 20 games) = -20.2, epsilon = 0.04, 475 steps/sec
+2026-11-28 02:28:11 step 147,330: avg score (last 20 games) = -20.2, epsilon = 0.03, 473 steps/sec
+2026-11-28 02:28:15 step 148,226: avg score (last 20 games) = -20.3, epsilon = 0.02, 470 steps/sec
+2026-11-28 02:28:19 step 149,445: avg score (last 20 games) = -20.3, epsilon = 0.01, 468 steps/sec
+2026-11-28 02:28:21 progress: step 150,000/2,000,000 (7.5%) | 268 steps/sec (last 25000) | training=True | games=161 | ETA 1.9 h
+2026-11-28 02:28:24 step 150,783: avg score (last 20 games) = -20.4, epsilon = 0.01, 465 steps/sec
+2026-11-28 02:28:30 step 152,430: avg score (last 20 games) = -20.4, epsilon = 0.01, 461 steps/sec
+2026-11-28 02:28:35 step 153,733: avg score (last 20 games) = -20.4, epsilon = 0.01, 458 steps/sec
+2026-11-28 02:28:41 step 155,192: avg score (last 20 games) = -20.6, epsilon = 0.01, 455 steps/sec
+2026-11-28 02:28:47 step 156,702: avg score (last 20 games) = -20.5, epsilon = 0.01, 451 steps/sec
+2026-11-28 02:28:51 step 157,644: avg score (last 20 games) = -20.5, epsilon = 0.01, 449 steps/sec
+2026-11-28 02:28:55 step 158,727: avg score (last 20 games) = -20.5, epsilon = 0.01, 446 steps/sec
+2026-11-28 02:29:02 step 160,352: avg score (last 20 games) = -20.4, epsilon = 0.01, 443 steps/sec
+2026-11-28 02:29:06 step 161,271: avg score (last 20 games) = -20.4, epsilon = 0.01, 441 steps/sec
+2026-11-28 02:29:10 step 162,363: avg score (last 20 games) = -20.4, epsilon = 0.01, 438 steps/sec
+2026-11-28 02:29:15 step 163,542: avg score (last 20 games) = -20.4, epsilon = 0.01, 436 steps/sec
+2026-11-28 02:29:20 step 164,726: avg score (last 20 games) = -20.4, epsilon = 0.01, 433 steps/sec
+2026-11-28 02:29:25 step 165,899: avg score (last 20 games) = -20.4, epsilon = 0.01, 431 steps/sec
+2026-11-28 02:29:31 step 167,379: avg score (last 20 games) = -20.4, epsilon = 0.01, 428 steps/sec
+2026-11-28 02:29:37 step 168,994: avg score (last 20 games) = -20.2, epsilon = 0.01, 426 steps/sec
+2026-11-28 02:29:43 step 170,767: avg score (last 20 games) = -20.1, epsilon = 0.01, 423 steps/sec
+2026-11-28 02:29:49 step 172,160: avg score (last 20 games) = -20.1, epsilon = 0.01, 420 steps/sec
+2026-11-28 02:29:55 step 173,690: avg score (last 20 games) = -20.1, epsilon = 0.01, 418 steps/sec
+2026-11-28 02:30:00 step 174,929: avg score (last 20 games) = -20.1, epsilon = 0.01, 416 steps/sec
+2026-11-28 02:30:01 progress: step 175,000/2,000,000 (8.8%) | 252 steps/sec (last 25000) | training=True | games=180 | ETA 2.0 h
+2026-11-28 02:30:05 step 176,103: avg score (last 20 games) = -20.1, epsilon = 0.01, 414 steps/sec
+2026-11-28 02:30:09 step 177,267: avg score (last 20 games) = -20.1, epsilon = 0.01, 413 steps/sec
+2026-11-28 02:30:16 step 179,277: avg score (last 20 games) = -19.9, epsilon = 0.01, 411 steps/sec
+2026-11-28 02:30:23 step 181,001: avg score (last 20 games) = -19.8, epsilon = 0.01, 408 steps/sec
+2026-11-28 02:30:29 step 182,502: avg score (last 20 games) = -19.9, epsilon = 0.01, 406 steps/sec
+2026-11-28 02:30:35 step 184,086: avg score (last 20 games) = -19.9, epsilon = 0.01, 405 steps/sec
+2026-11-28 02:30:41 step 185,867: avg score (last 20 games) = -19.9, epsilon = 0.01, 403 steps/sec
+2026-11-28 02:30:49 step 187,865: avg score (last 20 games) = -19.8, epsilon = 0.01, 400 steps/sec
+2026-11-28 02:30:55 step 189,409: avg score (last 20 games) = -19.9, epsilon = 0.01, 398 steps/sec
+2026-11-28 02:31:03 step 191,602: avg score (last 20 games) = -19.5, epsilon = 0.01, 396 steps/sec
+2026-11-28 02:31:09 step 193,245: avg score (last 20 games) = -19.3, epsilon = 0.01, 395 steps/sec
+2026-11-28 02:31:16 step 195,248: avg score (last 20 games) = -19.2, epsilon = 0.01, 393 steps/sec
+2026-11-28 02:31:22 step 196,666: avg score (last 20 games) = -19.0, epsilon = 0.01, 392 steps/sec
+2026-11-28 02:31:28 step 198,286: avg score (last 20 games) = -18.9, epsilon = 0.01, 390 steps/sec
+2026-11-28 02:31:34 step 199,832: avg score (last 20 games) = -18.9, epsilon = 0.01, 389 steps/sec
+2026-11-28 02:31:34 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_200000.pt
+2026-11-28 02:31:34 progress: step 200,000/2,000,000 (10.0%) | 267 steps/sec (last 25000) | training=True | games=195 | ETA 1.9 h
+2026-11-28 02:31:40 step 201,447: avg score (last 20 games) = -18.9, epsilon = 0.01, 387 steps/sec
+2026-11-28 02:31:46 step 203,079: avg score (last 20 games) = -18.9, epsilon = 0.01, 386 steps/sec
+2026-11-28 02:31:52 step 204,896: avg score (last 20 games) = -18.8, epsilon = 0.01, 385 steps/sec
+2026-11-28 02:31:59 step 206,838: avg score (last 20 games) = -18.8, epsilon = 0.01, 383 steps/sec
+2026-11-28 02:32:07 step 208,945: avg score (last 20 games) = -18.6, epsilon = 0.01, 382 steps/sec
+2026-11-28 02:32:14 step 210,869: avg score (last 20 games) = -18.6, epsilon = 0.01, 380 steps/sec
+2026-11-28 02:32:20 step 212,692: avg score (last 20 games) = -18.6, epsilon = 0.01, 379 steps/sec
+2026-11-28 02:32:27 step 214,640: avg score (last 20 games) = -18.6, epsilon = 0.01, 378 steps/sec
+2026-11-28 02:32:32 step 215,915: avg score (last 20 games) = -18.7, epsilon = 0.01, 378 steps/sec
+2026-11-28 02:32:39 step 218,060: avg score (last 20 games) = -18.6, epsilon = 0.01, 376 steps/sec
+2026-11-28 02:32:49 step 220,864: avg score (last 20 games) = -18.4, epsilon = 0.01, 375 steps/sec
+2026-11-28 02:32:57 step 223,274: avg score (last 20 games) = -18.4, epsilon = 0.01, 374 steps/sec
+2026-11-28 02:33:03 progress: step 225,000/2,000,000 (11.2%) | 281 steps/sec (last 25000) | training=True | games=207 | ETA 1.8 h
+2026-11-28 02:33:05 step 225,393: avg score (last 20 games) = -18.4, epsilon = 0.01, 373 steps/sec
+2026-11-28 02:33:12 step 227,613: avg score (last 20 games) = -18.2, epsilon = 0.01, 371 steps/sec
+2026-11-28 02:33:19 step 229,531: avg score (last 20 games) = -18.3, epsilon = 0.01, 370 steps/sec
+2026-11-28 02:33:27 step 231,759: avg score (last 20 games) = -18.4, epsilon = 0.01, 369 steps/sec
+2026-11-28 02:33:37 step 234,379: avg score (last 20 games) = -18.0, epsilon = 0.01, 368 steps/sec
+2026-11-28 02:33:45 step 236,743: avg score (last 20 games) = -17.9, epsilon = 0.01, 367 steps/sec
+2026-11-28 02:33:50 step 238,351: avg score (last 20 games) = -17.6, epsilon = 0.01, 366 steps/sec
+2026-11-28 02:33:56 step 240,150: avg score (last 20 games) = -17.6, epsilon = 0.01, 366 steps/sec
+2026-11-28 02:34:04 step 242,323: avg score (last 20 games) = -17.7, epsilon = 0.01, 365 steps/sec
+2026-11-28 02:34:12 step 244,702: avg score (last 20 games) = -17.9, epsilon = 0.01, 364 steps/sec
+2026-11-28 02:34:21 step 247,315: avg score (last 20 games) = -17.9, epsilon = 0.01, 363 steps/sec
+2026-11-28 02:34:31 progress: step 250,000/2,000,000 (12.5%) | 286 steps/sec (last 25000) | training=True | games=218 | ETA 1.7 h
+2026-11-28 02:34:31 step 250,244: avg score (last 20 games) = -17.6, epsilon = 0.01, 362 steps/sec
+2026-11-28 02:34:39 step 252,282: avg score (last 20 games) = -17.8, epsilon = 0.01, 361 steps/sec
+2026-11-28 02:34:46 step 254,273: avg score (last 20 games) = -17.7, epsilon = 0.01, 360 steps/sec
+2026-11-28 02:34:55 step 256,778: avg score (last 20 games) = -17.7, epsilon = 0.01, 359 steps/sec
+2026-11-28 02:35:00 step 258,339: avg score (last 20 games) = -17.6, epsilon = 0.01, 358 steps/sec
+2026-11-28 02:35:09 step 260,797: avg score (last 20 games) = -17.5, epsilon = 0.01, 358 steps/sec
+2026-11-28 02:35:15 step 262,632: avg score (last 20 games) = -17.6, epsilon = 0.01, 357 steps/sec
+2026-11-28 02:35:25 step 265,238: avg score (last 20 games) = -17.5, epsilon = 0.01, 356 steps/sec
+2026-11-28 02:35:32 step 267,422: avg score (last 20 games) = -17.5, epsilon = 0.01, 355 steps/sec
+2026-11-28 02:35:41 step 270,051: avg score (last 20 games) = -17.4, epsilon = 0.01, 354 steps/sec
+2026-11-28 02:35:52 step 272,881: avg score (last 20 games) = -17.5, epsilon = 0.01, 354 steps/sec
+2026-11-28 02:35:59 progress: step 275,000/2,000,000 (13.8%) | 283 steps/sec (last 25000) | training=True | games=229 | ETA 1.7 h
+2026-11-28 02:36:01 step 275,583: avg score (last 20 games) = -17.4, epsilon = 0.01, 353 steps/sec
+2026-11-28 02:36:10 step 277,940: avg score (last 20 games) = -17.4, epsilon = 0.01, 352 steps/sec
+2026-11-28 02:36:22 step 281,028: avg score (last 20 games) = -17.7, epsilon = 0.01, 350 steps/sec
+2026-11-28 02:36:33 step 284,076: avg score (last 20 games) = -17.6, epsilon = 0.01, 349 steps/sec
+2026-11-28 02:36:42 step 286,366: avg score (last 20 games) = -17.8, epsilon = 0.01, 348 steps/sec
+2026-11-28 02:36:53 step 289,593: avg score (last 20 games) = -17.5, epsilon = 0.01, 347 steps/sec
+2026-11-28 02:37:02 step 291,953: avg score (last 20 games) = -17.4, epsilon = 0.01, 347 steps/sec
+2026-11-28 02:37:11 step 294,602: avg score (last 20 games) = -17.2, epsilon = 0.01, 346 steps/sec
+2026-11-28 02:37:18 step 296,541: avg score (last 20 games) = -17.2, epsilon = 0.01, 345 steps/sec
+2026-11-28 02:37:30 step 299,689: avg score (last 20 games) = -17.4, epsilon = 0.01, 345 steps/sec
+2026-11-28 02:37:31 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_300000.pt
+2026-11-28 02:37:31 progress: step 300,000/2,000,000 (15.0%) | 273 steps/sec (last 25000) | training=True | games=239 | ETA 1.7 h
+2026-11-28 02:37:40 step 302,623: avg score (last 20 games) = -17.1, epsilon = 0.01, 344 steps/sec
+2026-11-28 02:37:52 step 305,909: avg score (last 20 games) = -16.9, epsilon = 0.01, 343 steps/sec
+2026-11-28 02:38:02 step 308,582: avg score (last 20 games) = -16.8, epsilon = 0.01, 342 steps/sec
+2026-11-28 02:38:13 step 311,629: avg score (last 20 games) = -16.6, epsilon = 0.01, 341 steps/sec
+2026-11-28 02:38:23 step 314,355: avg score (last 20 games) = -16.6, epsilon = 0.01, 341 steps/sec
+2026-11-28 02:38:36 step 318,026: avg score (last 20 games) = -16.6, epsilon = 0.01, 340 steps/sec
+2026-11-28 02:38:47 step 321,006: avg score (last 20 games) = -16.4, epsilon = 0.01, 339 steps/sec
+2026-11-28 02:38:59 step 324,244: avg score (last 20 games) = -16.2, epsilon = 0.01, 338 steps/sec
+2026-11-28 02:39:02 progress: step 325,000/2,000,000 (16.2%) | 275 steps/sec (last 25000) | training=True | games=247 | ETA 1.7 h
+2026-11-28 02:39:12 step 327,979: avg score (last 20 games) = -16.1, epsilon = 0.01, 337 steps/sec
+2026-11-28 02:39:22 step 330,633: avg score (last 20 games) = -16.0, epsilon = 0.01, 337 steps/sec
+2026-11-28 02:39:33 step 333,736: avg score (last 20 games) = -16.0, epsilon = 0.01, 336 steps/sec
+2026-11-28 02:39:43 step 336,694: avg score (last 20 games) = -16.1, epsilon = 0.01, 335 steps/sec
+2026-11-28 02:43:33 step 340,522: avg score (last 20 games) = -15.7, epsilon = 0.01, 276 steps/sec
+2026-11-28 02:43:49 step 344,193: avg score (last 20 games) = -15.8, epsilon = 0.01, 275 steps/sec
+2026-11-28 02:44:02 step 347,928: avg score (last 20 games) = -15.6, epsilon = 0.01, 276 steps/sec
+2026-11-28 02:44:10 progress: step 350,000/2,000,000 (17.5%) | 81 steps/sec (last 25000) | training=True | games=254 | ETA 5.7 h
+2026-11-28 02:44:13 step 351,047: avg score (last 20 games) = -15.6, epsilon = 0.01, 276 steps/sec
+2026-11-28 02:44:27 step 355,266: avg score (last 20 games) = -15.5, epsilon = 0.01, 276 steps/sec
+2026-11-28 02:44:37 step 358,319: avg score (last 20 games) = -15.6, epsilon = 0.01, 276 steps/sec
+2026-11-28 02:44:46 step 361,259: avg score (last 20 games) = -15.6, epsilon = 0.01, 277 steps/sec
+2026-11-28 02:44:56 step 364,232: avg score (last 20 games) = -15.4, epsilon = 0.01, 277 steps/sec
+2026-11-28 02:45:13 step 369,204: avg score (last 20 games) = -15.4, epsilon = 0.01, 277 steps/sec
+2026-11-28 02:45:23 step 372,106: avg score (last 20 games) = -15.6, epsilon = 0.01, 277 steps/sec
+2026-11-28 02:45:33 step 374,935: avg score (last 20 games) = -15.7, epsilon = 0.01, 277 steps/sec
+2026-11-28 02:45:33 progress: step 375,000/2,000,000 (18.8%) | 300 steps/sec (last 25000) | training=True | games=262 | ETA 1.5 h
+2026-11-28 02:45:48 step 379,251: avg score (last 20 games) = -15.7, epsilon = 0.01, 277 steps/sec
+2026-11-28 02:46:00 step 382,742: avg score (last 20 games) = -15.5, epsilon = 0.01, 277 steps/sec
+2026-11-28 02:46:10 step 385,756: avg score (last 20 games) = -15.6, epsilon = 0.01, 277 steps/sec
+2026-11-28 02:46:24 step 389,695: avg score (last 20 games) = -15.8, epsilon = 0.01, 278 steps/sec
+2026-11-28 02:46:35 step 392,889: avg score (last 20 games) = -15.8, epsilon = 0.01, 278 steps/sec
+2026-11-28 02:46:50 step 397,141: avg score (last 20 games) = -15.8, epsilon = 0.01, 278 steps/sec
+2026-11-28 02:47:00 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_400000.pt
+2026-11-28 02:47:00 progress: step 400,000/2,000,000 (20.0%) | 287 steps/sec (last 25000) | training=True | games=268 | ETA 1.5 h
+2026-11-28 02:47:02 step 400,567: avg score (last 20 games) = -15.7, epsilon = 0.01, 278 steps/sec
+2026-11-28 02:47:14 step 403,924: avg score (last 20 games) = -15.8, epsilon = 0.01, 278 steps/sec
+2026-11-28 02:47:24 step 406,767: avg score (last 20 games) = -15.7, epsilon = 0.01, 278 steps/sec
+2026-11-28 02:47:37 step 410,426: avg score (last 20 games) = -15.8, epsilon = 0.01, 278 steps/sec
+2026-11-28 02:47:47 step 413,358: avg score (last 20 games) = -15.8, epsilon = 0.01, 278 steps/sec
+2026-11-28 02:48:04 step 418,331: avg score (last 20 games) = -15.6, epsilon = 0.01, 278 steps/sec
+2026-11-28 02:48:15 step 421,271: avg score (last 20 games) = -15.7, epsilon = 0.01, 278 steps/sec
+2026-11-28 02:48:28 progress: step 425,000/2,000,000 (21.2%) | 286 steps/sec (last 25000) | training=True | games=275 | ETA 1.5 h
+2026-11-28 02:48:33 step 426,504: avg score (last 20 games) = -15.5, epsilon = 0.01, 278 steps/sec
+2026-11-28 02:48:46 step 430,542: avg score (last 20 games) = -15.2, epsilon = 0.01, 278 steps/sec
+2026-11-28 02:48:58 step 434,061: avg score (last 20 games) = -15.1, epsilon = 0.01, 279 steps/sec
+2026-11-28 02:49:08 step 437,166: avg score (last 20 games) = -15.1, epsilon = 0.01, 279 steps/sec
+2026-11-28 02:49:21 step 440,878: avg score (last 20 games) = -15.2, epsilon = 0.01, 279 steps/sec
+2026-11-28 02:49:35 step 444,703: avg score (last 20 games) = -14.8, epsilon = 0.01, 279 steps/sec
+2026-11-28 02:49:52 step 449,238: avg score (last 20 games) = -14.7, epsilon = 0.01, 279 steps/sec
+2026-11-28 02:49:56 progress: step 450,000/2,000,000 (22.5%) | 284 steps/sec (last 25000) | training=True | games=282 | ETA 1.5 h
+2026-11-28 02:50:10 step 453,557: avg score (last 20 games) = -14.4, epsilon = 0.01, 278 steps/sec
+2026-11-28 02:50:27 step 457,866: avg score (last 20 games) = -14.2, epsilon = 0.01, 278 steps/sec
+2026-11-28 02:50:42 step 461,747: avg score (last 20 games) = -13.9, epsilon = 0.01, 278 steps/sec
+2026-11-28 02:50:57 step 465,659: avg score (last 20 games) = -13.8, epsilon = 0.01, 278 steps/sec
+2026-11-28 02:51:10 step 469,068: avg score (last 20 games) = -13.7, epsilon = 0.01, 277 steps/sec
+2026-11-28 02:51:23 step 472,321: avg score (last 20 games) = -13.9, epsilon = 0.01, 277 steps/sec
+2026-11-28 02:51:33 progress: step 475,000/2,000,000 (23.8%) | 257 steps/sec (last 25000) | training=True | games=288 | ETA 1.7 h
+2026-11-28 02:51:38 step 476,184: avg score (last 20 games) = -14.1, epsilon = 0.01, 277 steps/sec
+2026-11-28 02:51:51 step 479,435: avg score (last 20 games) = -14.1, epsilon = 0.01, 277 steps/sec
+2026-11-28 02:52:04 step 483,030: avg score (last 20 games) = -13.9, epsilon = 0.01, 277 steps/sec
+2026-11-28 02:52:21 step 487,224: avg score (last 20 games) = -13.8, epsilon = 0.01, 277 steps/sec
+2026-11-28 02:52:36 step 491,077: avg score (last 20 games) = -13.7, epsilon = 0.01, 277 steps/sec
+2026-11-28 02:52:54 step 495,640: avg score (last 20 games) = -13.7, epsilon = 0.01, 276 steps/sec
+2026-11-28 02:53:09 step 499,798: avg score (last 20 games) = -13.4, epsilon = 0.01, 276 steps/sec
+2026-11-28 02:53:10 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_500000.pt
+2026-11-28 02:53:10 progress: step 500,000/2,000,000 (25.0%) | 258 steps/sec (last 25000) | training=True | games=295 | ETA 1.6 h
+2026-11-28 02:53:25 step 503,859: avg score (last 20 games) = -13.2, epsilon = 0.01, 276 steps/sec
+2026-11-28 02:53:41 step 507,953: avg score (last 20 games) = -13.2, epsilon = 0.01, 276 steps/sec
+2026-11-28 02:53:56 step 511,854: avg score (last 20 games) = -13.0, epsilon = 0.01, 276 steps/sec
+2026-11-28 02:54:17 step 517,356: avg score (last 20 games) = -12.8, epsilon = 0.01, 276 steps/sec
+2026-11-28 02:54:29 step 520,668: avg score (last 20 games) = -12.7, epsilon = 0.01, 276 steps/sec
+2026-11-28 02:54:46 progress: step 525,000/2,000,000 (26.2%) | 260 steps/sec (last 25000) | training=True | games=300 | ETA 1.6 h
+2026-11-28 02:54:47 step 525,171: avg score (last 20 games) = -12.8, epsilon = 0.01, 275 steps/sec
+2026-11-28 02:55:04 step 529,857: avg score (last 20 games) = -12.8, epsilon = 0.01, 275 steps/sec
+2026-11-28 02:55:18 step 533,369: avg score (last 20 games) = -12.9, epsilon = 0.01, 275 steps/sec
+2026-11-28 02:55:35 step 537,949: avg score (last 20 games) = -13.1, epsilon = 0.01, 275 steps/sec
+2026-11-28 02:55:50 step 541,616: avg score (last 20 games) = -13.3, epsilon = 0.01, 275 steps/sec
+2026-11-28 02:56:05 step 545,444: avg score (last 20 games) = -13.2, epsilon = 0.01, 275 steps/sec
+2026-11-28 02:56:21 step 549,609: avg score (last 20 games) = -13.2, epsilon = 0.01, 275 steps/sec
+2026-11-28 02:56:23 progress: step 550,000/2,000,000 (27.5%) | 258 steps/sec (last 25000) | training=True | games=307 | ETA 1.6 h
+2026-11-28 02:56:38 step 553,665: avg score (last 20 games) = -13.2, epsilon = 0.01, 274 steps/sec
+2026-11-28 02:56:51 step 557,000: avg score (last 20 games) = -13.2, epsilon = 0.01, 274 steps/sec
+2026-11-28 02:57:08 step 561,144: avg score (last 20 games) = -13.1, epsilon = 0.01, 274 steps/sec
+2026-11-28 02:57:25 step 565,405: avg score (last 20 games) = -13.2, epsilon = 0.01, 274 steps/sec
+2026-11-28 02:57:37 step 568,526: avg score (last 20 games) = -13.4, epsilon = 0.01, 274 steps/sec
+2026-11-28 02:57:56 step 573,248: avg score (last 20 games) = -13.4, epsilon = 0.01, 273 steps/sec
+2026-11-28 02:58:02 progress: step 575,000/2,000,000 (28.8%) | 252 steps/sec (last 25000) | training=True | games=313 | ETA 1.6 h
+2026-11-28 02:58:11 step 577,197: avg score (last 20 games) = -13.7, epsilon = 0.01, 273 steps/sec
+2026-11-28 02:58:24 step 580,569: avg score (last 20 games) = -13.8, epsilon = 0.01, 273 steps/sec
+2026-11-28 02:58:42 step 585,385: avg score (last 20 games) = -13.9, epsilon = 0.01, 273 steps/sec
+2026-11-28 02:58:59 step 589,608: avg score (last 20 games) = -14.1, epsilon = 0.01, 273 steps/sec
+2026-11-28 02:59:14 step 593,344: avg score (last 20 games) = -14.1, epsilon = 0.01, 273 steps/sec
+2026-11-28 02:59:35 step 598,876: avg score (last 20 games) = -14.3, epsilon = 0.01, 273 steps/sec
+2026-11-28 02:59:39 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_600000.pt
+2026-11-28 02:59:39 progress: step 600,000/2,000,000 (30.0%) | 258 steps/sec (last 25000) | training=True | games=319 | ETA 1.5 h
+2026-11-28 02:59:52 step 603,146: avg score (last 20 games) = -14.4, epsilon = 0.01, 273 steps/sec
+2026-11-28 03:00:10 step 607,629: avg score (last 20 games) = -14.5, epsilon = 0.01, 272 steps/sec
+2026-11-28 03:00:26 step 611,708: avg score (last 20 games) = -14.8, epsilon = 0.01, 272 steps/sec
+2026-11-28 03:00:39 step 615,044: avg score (last 20 games) = -15.0, epsilon = 0.01, 272 steps/sec
+2026-11-28 03:01:06 step 622,045: avg score (last 20 games) = -14.6, epsilon = 0.01, 272 steps/sec
+2026-11-28 03:01:18 progress: step 625,000/2,000,000 (31.2%) | 254 steps/sec (last 25000) | training=True | games=324 | ETA 1.5 h
+2026-11-28 03:01:21 step 625,860: avg score (last 20 games) = -14.5, epsilon = 0.01, 272 steps/sec
+2026-11-28 03:01:38 step 630,151: avg score (last 20 games) = -14.3, epsilon = 0.01, 272 steps/sec
+2026-11-28 03:02:02 step 636,488: avg score (last 20 games) = -14.1, epsilon = 0.01, 272 steps/sec
+2026-11-28 03:02:21 step 641,445: avg score (last 20 games) = -13.9, epsilon = 0.01, 272 steps/sec
+2026-11-28 03:02:38 step 645,822: avg score (last 20 games) = -13.9, epsilon = 0.01, 272 steps/sec
+2026-11-28 03:02:55 step 649,929: avg score (last 20 games) = -13.9, epsilon = 0.01, 271 steps/sec
+2026-11-28 03:02:55 progress: step 650,000/2,000,000 (32.5%) | 257 steps/sec (last 25000) | training=True | games=330 | ETA 1.5 h
+2026-11-28 03:03:08 step 653,373: avg score (last 20 games) = -13.8, epsilon = 0.01, 271 steps/sec
+2026-11-28 03:03:24 step 657,465: avg score (last 20 games) = -13.8, epsilon = 0.01, 271 steps/sec
+2026-11-28 03:03:42 step 662,029: avg score (last 20 games) = -13.8, epsilon = 0.01, 271 steps/sec
+2026-11-28 03:04:02 step 666,985: avg score (last 20 games) = -13.6, epsilon = 0.01, 271 steps/sec
+2026-11-28 03:04:13 step 669,972: avg score (last 20 games) = -13.8, epsilon = 0.01, 271 steps/sec
+2026-11-28 03:04:26 step 673,322: avg score (last 20 games) = -13.9, epsilon = 0.01, 271 steps/sec
+2026-11-28 03:04:33 progress: step 675,000/2,000,000 (33.8%) | 255 steps/sec (last 25000) | training=True | games=336 | ETA 1.4 h
+2026-11-28 03:04:41 step 677,267: avg score (last 20 games) = -14.0, epsilon = 0.01, 271 steps/sec
+2026-11-28 03:04:56 step 680,778: avg score (last 20 games) = -14.3, epsilon = 0.01, 271 steps/sec
+2026-11-28 03:05:17 step 686,205: avg score (last 20 games) = -13.7, epsilon = 0.01, 270 steps/sec
+2026-11-28 03:05:33 step 690,127: avg score (last 20 games) = -13.6, epsilon = 0.01, 270 steps/sec
+2026-11-28 03:05:49 step 694,152: avg score (last 20 games) = -13.3, epsilon = 0.01, 270 steps/sec
+2026-11-28 03:06:04 step 698,129: avg score (last 20 games) = -13.2, epsilon = 0.01, 270 steps/sec
+2026-11-28 03:06:11 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_700000.pt
+2026-11-28 03:06:11 progress: step 700,000/2,000,000 (35.0%) | 254 steps/sec (last 25000) | training=True | games=342 | ETA 1.4 h
+2026-11-28 03:06:22 step 702,797: avg score (last 20 games) = -12.9, epsilon = 0.01, 270 steps/sec
+2026-11-28 03:06:41 step 707,513: avg score (last 20 games) = -13.5, epsilon = 0.01, 270 steps/sec
+2026-11-28 03:06:58 step 711,793: avg score (last 20 games) = -13.3, epsilon = 0.01, 270 steps/sec
+2026-11-28 03:07:20 step 717,156: avg score (last 20 games) = -13.4, epsilon = 0.01, 270 steps/sec
+2026-11-28 03:07:40 step 722,259: avg score (last 20 games) = -13.8, epsilon = 0.01, 269 steps/sec
+2026-11-28 03:07:51 progress: step 725,000/2,000,000 (36.2%) | 252 steps/sec (last 25000) | training=True | games=347 | ETA 1.4 h
+2026-11-28 03:08:06 step 728,818: avg score (last 20 games) = -13.6, epsilon = 0.01, 269 steps/sec
+2026-11-28 03:08:33 step 735,561: avg score (last 20 games) = -13.2, epsilon = 0.01, 269 steps/sec
+2026-11-28 03:08:52 step 740,316: avg score (last 20 games) = -13.3, epsilon = 0.01, 269 steps/sec
+2026-11-28 03:09:05 step 743,505: avg score (last 20 games) = -13.6, epsilon = 0.01, 269 steps/sec
+2026-11-28 03:09:30 progress: step 750,000/2,000,000 (37.5%) | 252 steps/sec (last 25000) | training=True | games=351 | ETA 1.4 h
+2026-11-28 03:09:32 step 750,561: avg score (last 20 games) = -13.2, epsilon = 0.01, 269 steps/sec
+2026-11-28 03:09:47 step 754,391: avg score (last 20 games) = -13.6, epsilon = 0.01, 269 steps/sec
+2026-11-28 03:10:07 step 759,581: avg score (last 20 games) = -13.4, epsilon = 0.01, 269 steps/sec
+2026-11-28 03:10:22 step 763,460: avg score (last 20 games) = -13.4, epsilon = 0.01, 269 steps/sec
+2026-11-28 03:10:41 step 768,271: avg score (last 20 games) = -13.3, epsilon = 0.01, 268 steps/sec
+2026-11-28 03:10:57 step 772,172: avg score (last 20 games) = -13.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 03:11:08 progress: step 775,000/2,000,000 (38.8%) | 256 steps/sec (last 25000) | training=True | games=357 | ETA 1.3 h
+2026-11-28 03:11:24 step 779,255: avg score (last 20 games) = -13.0, epsilon = 0.01, 268 steps/sec
+2026-11-28 03:11:42 step 783,791: avg score (last 20 games) = -13.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 03:12:02 step 789,071: avg score (last 20 games) = -13.3, epsilon = 0.01, 268 steps/sec
+2026-11-28 03:12:19 step 793,601: avg score (last 20 games) = -13.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 03:12:44 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_800000.pt
+2026-11-28 03:12:44 progress: step 800,000/2,000,000 (40.0%) | 260 steps/sec (last 25000) | training=True | games=361 | ETA 1.3 h
+2026-11-28 03:12:47 step 800,715: avg score (last 20 games) = -12.7, epsilon = 0.01, 268 steps/sec
+2026-11-28 03:13:08 step 805,997: avg score (last 20 games) = -12.6, epsilon = 0.01, 268 steps/sec
+2026-11-28 03:13:33 step 812,395: avg score (last 20 games) = -11.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 03:13:55 step 818,199: avg score (last 20 games) = -11.8, epsilon = 0.01, 268 steps/sec
+2026-11-28 03:14:19 step 824,188: avg score (last 20 games) = -11.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 03:14:22 progress: step 825,000/2,000,000 (41.2%) | 255 steps/sec (last 25000) | training=True | games=366 | ETA 1.3 h
+2026-11-28 03:14:39 step 829,228: avg score (last 20 games) = -11.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 03:14:55 step 833,314: avg score (last 20 games) = -11.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 03:15:19 step 839,546: avg score (last 20 games) = -11.1, epsilon = 0.01, 267 steps/sec
+2026-11-28 03:15:38 step 844,447: avg score (last 20 games) = -10.8, epsilon = 0.01, 267 steps/sec
+2026-11-28 03:15:56 step 849,074: avg score (last 20 games) = -10.6, epsilon = 0.01, 267 steps/sec
+2026-11-28 03:16:00 progress: step 850,000/2,000,000 (42.5%) | 254 steps/sec (last 25000) | training=True | games=371 | ETA 1.3 h
+2026-11-28 03:16:17 step 854,463: avg score (last 20 games) = -10.6, epsilon = 0.01, 267 steps/sec
+2026-11-28 03:16:38 step 859,960: avg score (last 20 games) = -10.1, epsilon = 0.01, 267 steps/sec
+2026-11-28 03:17:01 step 865,800: avg score (last 20 games) = -10.1, epsilon = 0.01, 267 steps/sec
+2026-11-28 03:17:16 step 869,598: avg score (last 20 games) = -10.1, epsilon = 0.01, 267 steps/sec
+2026-11-28 03:17:37 progress: step 875,000/2,000,000 (43.8%) | 258 steps/sec (last 25000) | training=True | games=375 | ETA 1.2 h
+2026-11-28 03:17:42 step 876,421: avg score (last 20 games) = -9.8, epsilon = 0.01, 267 steps/sec
+2026-11-28 03:18:02 step 881,361: avg score (last 20 games) = -9.4, epsilon = 0.01, 267 steps/sec
+2026-11-28 03:18:18 step 885,584: avg score (last 20 games) = -9.8, epsilon = 0.01, 267 steps/sec
+2026-11-28 03:18:39 step 891,224: avg score (last 20 games) = -9.8, epsilon = 0.01, 267 steps/sec
+2026-11-28 03:18:55 step 895,294: avg score (last 20 games) = -9.8, epsilon = 0.01, 267 steps/sec
+2026-11-28 03:19:10 step 899,083: avg score (last 20 games) = -10.2, epsilon = 0.01, 267 steps/sec
+2026-11-28 03:19:14 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_900000.pt
+2026-11-28 03:19:14 progress: step 900,000/2,000,000 (45.0%) | 257 steps/sec (last 25000) | training=True | games=381 | ETA 1.2 h
+2026-11-28 03:19:21 step 901,691: avg score (last 20 games) = -10.8, epsilon = 0.01, 267 steps/sec
+2026-11-28 03:19:42 step 907,070: avg score (last 20 games) = -10.7, epsilon = 0.01, 267 steps/sec
+2026-11-28 03:20:02 step 912,341: avg score (last 20 games) = -11.1, epsilon = 0.01, 267 steps/sec
+2026-11-28 03:20:19 step 916,579: avg score (last 20 games) = -11.4, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:20:34 step 920,408: avg score (last 20 games) = -12.1, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:20:52 progress: step 925,000/2,000,000 (46.2%) | 255 steps/sec (last 25000) | training=True | games=386 | ETA 1.2 h
+2026-11-28 03:20:52 step 925,029: avg score (last 20 games) = -12.1, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:21:11 step 929,884: avg score (last 20 games) = -12.1, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:21:33 step 935,707: avg score (last 20 games) = -11.8, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:21:54 step 941,248: avg score (last 20 games) = -11.7, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:22:14 step 946,462: avg score (last 20 games) = -11.4, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:22:28 progress: step 950,000/2,000,000 (47.5%) | 259 steps/sec (last 25000) | training=True | games=391 | ETA 1.1 h
+2026-11-28 03:22:38 step 952,434: avg score (last 20 games) = -11.4, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:22:50 step 955,600: avg score (last 20 games) = -11.8, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:23:15 step 961,701: avg score (last 20 games) = -11.8, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:23:40 step 968,303: avg score (last 20 games) = -11.3, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:24:06 progress: step 975,000/2,000,000 (48.8%) | 256 steps/sec (last 25000) | training=True | games=395 | ETA 1.1 h
+2026-11-28 03:24:07 step 975,250: avg score (last 20 games) = -11.4, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:24:35 step 982,410: avg score (last 20 games) = -11.2, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:24:51 step 986,424: avg score (last 20 games) = -11.1, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:25:08 step 990,911: avg score (last 20 games) = -10.9, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:25:35 step 997,785: avg score (last 20 games) = -10.3, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:25:44 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_1000000.pt
+2026-11-28 03:25:44 progress: step 1,000,000/2,000,000 (50.0%) | 257 steps/sec (last 25000) | training=True | games=400 | ETA 1.1 h
+2026-11-28 03:25:51 step 1,001,761: avg score (last 20 games) = -10.3, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:26:15 step 1,008,020: avg score (last 20 games) = -10.0, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:26:42 step 1,014,814: avg score (last 20 games) = -9.2, epsilon = 0.01, 266 steps/sec
+2026-11-28 03:27:07 step 1,021,207: avg score (last 20 games) = -9.0, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:27:22 progress: step 1,025,000/2,000,000 (51.2%) | 255 steps/sec (last 25000) | training=True | games=404 | ETA 1.1 h
+2026-11-28 03:27:24 step 1,025,748: avg score (last 20 games) = -8.8, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:27:45 step 1,030,911: avg score (last 20 games) = -7.8, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:28:08 step 1,036,776: avg score (last 20 games) = -7.5, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:28:30 step 1,042,536: avg score (last 20 games) = -7.4, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:29:00 step 1,049,992: avg score (last 20 games) = -7.5, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:29:00 progress: step 1,050,000/2,000,000 (52.5%) | 255 steps/sec (last 25000) | training=True | games=409 | ETA 1.0 h
+2026-11-28 03:29:15 step 1,053,777: avg score (last 20 games) = -7.7, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:29:38 step 1,059,559: avg score (last 20 games) = -7.5, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:30:01 step 1,065,352: avg score (last 20 games) = -7.3, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:30:25 step 1,071,441: avg score (last 20 games) = -6.9, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:30:40 progress: step 1,075,000/2,000,000 (53.8%) | 250 steps/sec (last 25000) | training=True | games=413 | ETA 1.0 h
+2026-11-28 03:30:47 step 1,076,869: avg score (last 20 games) = -6.8, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:31:03 step 1,080,965: avg score (last 20 games) = -6.8, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:31:24 step 1,086,136: avg score (last 20 games) = -6.8, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:31:48 step 1,092,182: avg score (last 20 games) = -7.2, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:32:17 step 1,099,750: avg score (last 20 games) = -6.5, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:32:18 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_1100000.pt
+2026-11-28 03:32:18 progress: step 1,100,000/2,000,000 (55.0%) | 253 steps/sec (last 25000) | training=True | games=418 | ETA 1.0 h
+2026-11-28 03:32:37 step 1,104,803: avg score (last 20 games) = -6.7, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:33:00 step 1,110,823: avg score (last 20 games) = -6.5, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:33:20 step 1,115,744: avg score (last 20 games) = -5.5, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:33:43 step 1,121,931: avg score (last 20 games) = -5.5, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:33:56 progress: step 1,125,000/2,000,000 (56.2%) | 257 steps/sec (last 25000) | training=True | games=422 | ETA 0.9 h
+2026-11-28 03:34:07 step 1,127,769: avg score (last 20 games) = -6.1, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:34:20 step 1,131,188: avg score (last 20 games) = -6.2, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:34:50 step 1,138,682: avg score (last 20 games) = -5.5, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:35:04 step 1,142,318: avg score (last 20 games) = -6.1, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:35:25 step 1,148,200: avg score (last 20 games) = -5.8, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:35:32 progress: step 1,150,000/2,000,000 (57.5%) | 259 steps/sec (last 25000) | training=True | games=427 | ETA 0.9 h
+2026-11-28 03:35:45 step 1,153,266: avg score (last 20 games) = -5.7, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:36:06 step 1,158,456: avg score (last 20 games) = -5.3, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:36:31 step 1,164,950: avg score (last 20 games) = -4.6, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:36:44 step 1,168,254: avg score (last 20 games) = -3.7, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:37:00 step 1,172,227: avg score (last 20 games) = -3.1, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:37:11 progress: step 1,175,000/2,000,000 (58.8%) | 254 steps/sec (last 25000) | training=True | games=432 | ETA 0.9 h
+2026-11-28 03:37:24 step 1,178,366: avg score (last 20 games) = -2.7, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:37:54 step 1,186,033: avg score (last 20 games) = -2.5, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:38:15 step 1,191,533: avg score (last 20 games) = -1.9, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:38:28 step 1,194,762: avg score (last 20 games) = -0.8, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:38:44 step 1,199,031: avg score (last 20 games) = -0.1, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:38:48 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_1200000.pt
+2026-11-28 03:38:48 progress: step 1,200,000/2,000,000 (60.0%) | 257 steps/sec (last 25000) | training=True | games=437 | ETA 0.9 h
+2026-11-28 03:39:04 step 1,203,987: avg score (last 20 games) = 0.0, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:39:20 step 1,208,225: avg score (last 20 games) = 1.0, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:39:31 step 1,210,935: avg score (last 20 games) = 0.1, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:39:44 step 1,214,358: avg score (last 20 games) = 0.5, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:40:06 step 1,219,963: avg score (last 20 games) = 1.1, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:40:25 step 1,224,811: avg score (last 20 games) = 1.9, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:40:26 progress: step 1,225,000/2,000,000 (61.2%) | 255 steps/sec (last 25000) | training=True | games=443 | ETA 0.8 h
+2026-11-28 03:40:35 step 1,227,195: avg score (last 20 games) = 3.2, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:40:53 step 1,231,672: avg score (last 20 games) = 3.5, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:41:11 step 1,236,291: avg score (last 20 games) = 4.6, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:41:23 step 1,239,389: avg score (last 20 games) = 5.2, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:41:39 step 1,243,432: avg score (last 20 games) = 4.9, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:41:59 step 1,248,867: avg score (last 20 games) = 4.9, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:42:04 progress: step 1,250,000/2,000,000 (62.5%) | 255 steps/sec (last 25000) | training=True | games=449 | ETA 0.8 h
+2026-11-28 03:42:17 step 1,253,410: avg score (last 20 games) = 5.0, epsilon = 0.01, 263 steps/sec
+2026-11-28 03:42:33 step 1,257,575: avg score (last 20 games) = 4.6, epsilon = 0.01, 263 steps/sec
+2026-11-28 03:42:43 step 1,260,407: avg score (last 20 games) = 4.7, epsilon = 0.01, 263 steps/sec
+2026-11-28 03:42:52 step 1,262,713: avg score (last 20 games) = 5.7, epsilon = 0.01, 263 steps/sec
+2026-11-28 03:43:12 step 1,268,386: avg score (last 20 games) = 5.5, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:43:26 step 1,272,416: avg score (last 20 games) = 5.6, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:43:35 progress: step 1,275,000/2,000,000 (63.8%) | 274 steps/sec (last 25000) | training=True | games=455 | ETA 0.7 h
+2026-11-28 03:43:41 step 1,276,495: avg score (last 20 games) = 5.4, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:43:54 step 1,279,861: avg score (last 20 games) = 5.7, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:44:12 step 1,284,403: avg score (last 20 games) = 5.8, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:44:25 step 1,287,885: avg score (last 20 games) = 6.3, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:44:34 step 1,290,266: avg score (last 20 games) = 8.0, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:44:53 step 1,295,303: avg score (last 20 games) = 7.8, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:45:04 step 1,298,416: avg score (last 20 games) = 8.2, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:45:09 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_1300000.pt
+2026-11-28 03:45:09 progress: step 1,300,000/2,000,000 (65.0%) | 266 steps/sec (last 25000) | training=True | games=462 | ETA 0.7 h
+2026-11-28 03:45:17 step 1,302,034: avg score (last 20 games) = 8.2, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:45:29 step 1,305,482: avg score (last 20 games) = 7.8, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:45:39 step 1,308,247: avg score (last 20 games) = 8.2, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:45:49 step 1,310,990: avg score (last 20 games) = 8.7, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:45:56 step 1,312,982: avg score (last 20 games) = 9.1, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:46:05 step 1,315,656: avg score (last 20 games) = 10.3, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:46:13 step 1,317,752: avg score (last 20 games) = 11.2, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:46:22 step 1,320,388: avg score (last 20 games) = 11.8, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:46:31 step 1,322,883: avg score (last 20 games) = 12.2, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:46:39 progress: step 1,325,000/2,000,000 (66.2%) | 280 steps/sec (last 25000) | training=True | games=471 | ETA 0.7 h
+2026-11-28 03:46:42 step 1,325,927: avg score (last 20 games) = 12.7, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:46:51 step 1,328,475: avg score (last 20 games) = 12.6, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:46:59 step 1,330,682: avg score (last 20 games) = 13.7, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:47:08 step 1,333,275: avg score (last 20 games) = 14.1, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:47:17 step 1,335,915: avg score (last 20 games) = 14.2, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:47:25 step 1,338,075: avg score (last 20 games) = 14.7, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:47:36 step 1,341,178: avg score (last 20 games) = 15.1, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:47:44 step 1,343,551: avg score (last 20 games) = 14.9, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:47:56 step 1,346,879: avg score (last 20 games) = 14.8, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:48:06 step 1,349,614: avg score (last 20 games) = 15.2, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:48:07 progress: step 1,350,000/2,000,000 (67.5%) | 281 steps/sec (last 25000) | training=True | games=481 | ETA 0.6 h
+2026-11-28 03:48:17 step 1,352,593: avg score (last 20 games) = 15.2, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:48:25 step 1,354,848: avg score (last 20 games) = 15.7, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:48:39 step 1,358,363: avg score (last 20 games) = 15.4, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:48:51 step 1,361,486: avg score (last 20 games) = 15.2, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:49:06 step 1,365,441: avg score (last 20 games) = 14.8, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:49:15 step 1,367,511: avg score (last 20 games) = 14.8, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:49:24 step 1,369,897: avg score (last 20 games) = 15.1, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:49:40 step 1,374,049: avg score (last 20 games) = 14.2, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:49:44 progress: step 1,375,000/2,000,000 (68.8%) | 260 steps/sec (last 25000) | training=True | games=489 | ETA 0.7 h
+2026-11-28 03:49:54 step 1,377,612: avg score (last 20 games) = 14.0, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:50:02 step 1,379,947: avg score (last 20 games) = 14.1, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:50:11 step 1,382,481: avg score (last 20 games) = 14.2, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:50:25 step 1,386,437: avg score (last 20 games) = 13.4, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:50:35 step 1,389,293: avg score (last 20 games) = 13.4, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:50:43 step 1,391,427: avg score (last 20 games) = 13.7, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:50:53 step 1,394,316: avg score (last 20 games) = 13.7, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:51:01 step 1,396,596: avg score (last 20 games) = 13.7, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:51:10 step 1,399,116: avg score (last 20 games) = 14.1, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:51:13 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_1400000.pt
+2026-11-28 03:51:13 progress: step 1,400,000/2,000,000 (70.0%) | 279 steps/sec (last 25000) | training=True | games=498 | ETA 0.6 h
+2026-11-28 03:51:18 step 1,401,238: avg score (last 20 games) = 14.2, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:51:28 step 1,403,883: avg score (last 20 games) = 14.5, epsilon = 0.01, 264 steps/sec
+2026-11-28 03:51:39 step 1,407,060: avg score (last 20 games) = 14.4, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:51:49 step 1,409,799: avg score (last 20 games) = 14.7, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:51:58 step 1,412,459: avg score (last 20 games) = 14.7, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:52:10 step 1,415,641: avg score (last 20 games) = 14.8, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:52:19 step 1,418,351: avg score (last 20 games) = 14.8, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:52:28 step 1,420,679: avg score (last 20 games) = 15.2, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:52:36 step 1,422,955: avg score (last 20 games) = 15.0, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:52:43 progress: step 1,425,000/2,000,000 (71.2%) | 278 steps/sec (last 25000) | training=True | games=507 | ETA 0.6 h
+2026-11-28 03:52:45 step 1,425,408: avg score (last 20 games) = 14.9, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:52:53 step 1,427,897: avg score (last 20 games) = 15.6, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:53:02 step 1,430,293: avg score (last 20 games) = 15.8, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:53:13 step 1,433,487: avg score (last 20 games) = 15.8, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:53:22 step 1,435,791: avg score (last 20 games) = 15.8, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:53:30 step 1,438,104: avg score (last 20 games) = 16.7, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:53:39 step 1,440,680: avg score (last 20 games) = 16.6, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:53:49 step 1,443,375: avg score (last 20 games) = 16.3, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:54:03 step 1,446,850: avg score (last 20 games) = 16.4, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:54:13 step 1,449,477: avg score (last 20 games) = 16.1, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:54:15 progress: step 1,450,000/2,000,000 (72.5%) | 273 steps/sec (last 25000) | training=True | games=517 | ETA 0.6 h
+2026-11-28 03:54:21 step 1,451,706: avg score (last 20 games) = 16.1, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:54:37 step 1,455,781: avg score (last 20 games) = 15.5, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:54:47 step 1,458,425: avg score (last 20 games) = 15.2, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:54:58 step 1,461,621: avg score (last 20 games) = 15.2, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:55:09 step 1,464,470: avg score (last 20 games) = 15.4, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:55:17 step 1,466,826: avg score (last 20 games) = 15.5, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:55:26 step 1,469,211: avg score (last 20 games) = 16.0, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:55:35 step 1,471,547: avg score (last 20 games) = 16.1, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:55:45 step 1,473,921: avg score (last 20 games) = 16.1, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:55:49 progress: step 1,475,000/2,000,000 (73.8%) | 266 steps/sec (last 25000) | training=True | games=526 | ETA 0.5 h
+2026-11-28 03:55:56 step 1,476,961: avg score (last 20 games) = 15.8, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:56:08 step 1,479,964: avg score (last 20 games) = 15.6, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:56:22 step 1,483,437: avg score (last 20 games) = 15.2, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:56:34 step 1,486,656: avg score (last 20 games) = 14.9, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:56:44 step 1,489,131: avg score (last 20 games) = 15.1, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:56:55 step 1,492,249: avg score (last 20 games) = 14.7, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:57:07 step 1,495,380: avg score (last 20 games) = 14.6, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:57:20 step 1,498,610: avg score (last 20 games) = 14.1, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:57:26 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_1500000.pt
+2026-11-28 03:57:26 progress: step 1,500,000/2,000,000 (75.0%) | 258 steps/sec (last 25000) | training=True | games=534 | ETA 0.5 h
+2026-11-28 03:57:30 step 1,501,136: avg score (last 20 games) = 14.2, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:57:41 step 1,503,807: avg score (last 20 games) = 14.1, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:57:52 step 1,506,484: avg score (last 20 games) = 14.2, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:58:00 step 1,508,568: avg score (last 20 games) = 14.3, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:58:11 step 1,511,433: avg score (last 20 games) = 14.8, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:58:22 step 1,514,350: avg score (last 20 games) = 14.8, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:58:32 step 1,517,221: avg score (last 20 games) = 14.9, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:58:45 step 1,520,367: avg score (last 20 games) = 14.4, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:58:58 step 1,523,700: avg score (last 20 games) = 14.2, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:59:03 progress: step 1,525,000/2,000,000 (76.2%) | 257 steps/sec (last 25000) | training=True | games=543 | ETA 0.5 h
+2026-11-28 03:59:11 step 1,527,007: avg score (last 20 games) = 13.8, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:59:22 step 1,529,805: avg score (last 20 games) = 13.8, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:59:33 step 1,532,411: avg score (last 20 games) = 13.8, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:59:45 step 1,535,443: avg score (last 20 games) = 13.8, epsilon = 0.01, 265 steps/sec
+2026-11-28 03:59:55 step 1,538,089: avg score (last 20 games) = 13.9, epsilon = 0.01, 264 steps/sec
+2026-11-28 04:00:07 step 1,541,174: avg score (last 20 games) = 14.2, epsilon = 0.01, 264 steps/sec
+2026-11-28 04:00:19 step 1,544,162: avg score (last 20 games) = 14.4, epsilon = 0.01, 264 steps/sec
+2026-11-28 04:00:29 step 1,547,047: avg score (last 20 games) = 14.3, epsilon = 0.01, 265 steps/sec
+2026-11-28 04:00:38 progress: step 1,550,000/2,000,000 (77.5%) | 262 steps/sec (last 25000) | training=True | games=551 | ETA 0.5 h
+2026-11-28 04:00:39 step 1,550,303: avg score (last 20 games) = 14.4, epsilon = 0.01, 265 steps/sec
+2026-11-28 04:00:48 step 1,552,854: avg score (last 20 games) = 14.4, epsilon = 0.01, 265 steps/sec
+2026-11-28 04:00:56 step 1,555,384: avg score (last 20 games) = 14.9, epsilon = 0.01, 265 steps/sec
+2026-11-28 04:01:05 step 1,558,199: avg score (last 20 games) = 14.9, epsilon = 0.01, 265 steps/sec
+2026-11-28 04:01:13 step 1,561,074: avg score (last 20 games) = 15.1, epsilon = 0.01, 265 steps/sec
+2026-11-28 04:01:21 step 1,563,249: avg score (last 20 games) = 15.2, epsilon = 0.01, 265 steps/sec
+2026-11-28 04:01:27 step 1,565,275: avg score (last 20 games) = 15.2, epsilon = 0.01, 265 steps/sec
+2026-11-28 04:01:36 step 1,568,023: avg score (last 20 games) = 15.0, epsilon = 0.01, 265 steps/sec
+2026-11-28 04:01:47 step 1,571,443: avg score (last 20 games) = 14.6, epsilon = 0.01, 265 steps/sec
+2026-11-28 04:01:55 step 1,574,022: avg score (last 20 games) = 14.5, epsilon = 0.01, 265 steps/sec
+2026-11-28 04:01:58 progress: step 1,575,000/2,000,000 (78.8%) | 315 steps/sec (last 25000) | training=True | games=561 | ETA 0.4 h
+2026-11-28 04:02:04 step 1,577,176: avg score (last 20 games) = 14.7, epsilon = 0.01, 265 steps/sec
+2026-11-28 04:02:11 step 1,579,633: avg score (last 20 games) = 14.8, epsilon = 0.01, 265 steps/sec
+2026-11-28 04:02:21 step 1,582,936: avg score (last 20 games) = 15.1, epsilon = 0.01, 266 steps/sec
+2026-11-28 04:02:31 step 1,586,517: avg score (last 20 games) = 14.9, epsilon = 0.01, 266 steps/sec
+2026-11-28 04:02:37 step 1,588,815: avg score (last 20 games) = 15.0, epsilon = 0.01, 266 steps/sec
+2026-11-28 04:02:45 step 1,591,455: avg score (last 20 games) = 15.2, epsilon = 0.01, 266 steps/sec
+2026-11-28 04:02:55 step 1,594,851: avg score (last 20 games) = 15.1, epsilon = 0.01, 266 steps/sec
+2026-11-28 04:03:02 step 1,597,362: avg score (last 20 games) = 15.3, epsilon = 0.01, 266 steps/sec
+2026-11-28 04:03:09 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_1600000.pt
+2026-11-28 04:03:09 progress: step 1,600,000/2,000,000 (80.0%) | 350 steps/sec (last 25000) | training=True | games=569 | ETA 0.3 h
+2026-11-28 04:03:14 step 1,601,400: avg score (last 20 games) = 15.0, epsilon = 0.01, 266 steps/sec
+2026-11-28 04:03:20 step 1,603,682: avg score (last 20 games) = 15.1, epsilon = 0.01, 266 steps/sec
+2026-11-28 04:03:27 step 1,605,888: avg score (last 20 games) = 15.5, epsilon = 0.01, 266 steps/sec
+2026-11-28 04:03:36 step 1,608,903: avg score (last 20 games) = 15.3, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:03:42 step 1,610,930: avg score (last 20 games) = 15.4, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:03:50 step 1,613,283: avg score (last 20 games) = 15.6, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:03:56 step 1,615,543: avg score (last 20 games) = 15.8, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:04:04 step 1,617,882: avg score (last 20 games) = 15.9, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:04:12 step 1,620,296: avg score (last 20 games) = 15.9, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:04:19 step 1,622,838: avg score (last 20 games) = 15.9, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:04:26 progress: step 1,625,000/2,000,000 (81.2%) | 326 steps/sec (last 25000) | training=True | games=579 | ETA 0.3 h
+2026-11-28 04:04:26 step 1,625,097: avg score (last 20 games) = 16.6, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:04:34 step 1,627,837: avg score (last 20 games) = 16.6, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:04:41 step 1,630,400: avg score (last 20 games) = 16.9, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:04:49 step 1,632,998: avg score (last 20 games) = 16.8, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:04:58 step 1,635,855: avg score (last 20 games) = 16.9, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:05:04 step 1,637,969: avg score (last 20 games) = 17.3, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:05:10 step 1,640,317: avg score (last 20 games) = 17.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:05:17 step 1,642,614: avg score (last 20 games) = 17.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:05:25 step 1,644,998: avg score (last 20 games) = 17.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:05:34 step 1,647,342: avg score (last 20 games) = 17.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:05:43 progress: step 1,650,000/2,000,000 (82.5%) | 323 steps/sec (last 25000) | training=True | games=589 | ETA 0.3 h
+2026-11-28 04:05:44 step 1,650,213: avg score (last 20 games) = 17.7, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:05:55 step 1,653,122: avg score (last 20 games) = 17.5, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:06:04 step 1,655,611: avg score (last 20 games) = 17.3, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:06:15 step 1,658,633: avg score (last 20 games) = 17.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:06:24 step 1,661,025: avg score (last 20 games) = 17.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:06:33 step 1,663,543: avg score (last 20 games) = 17.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:06:41 step 1,665,857: avg score (last 20 games) = 17.0, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:06:49 step 1,667,922: avg score (last 20 games) = 16.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:06:58 step 1,670,623: avg score (last 20 games) = 16.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:07:08 step 1,673,316: avg score (last 20 games) = 17.0, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:07:15 progress: step 1,675,000/2,000,000 (83.8%) | 274 steps/sec (last 25000) | training=True | games=599 | ETA 0.3 h
+2026-11-28 04:07:18 step 1,675,905: avg score (last 20 games) = 16.8, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:07:26 step 1,678,089: avg score (last 20 games) = 17.0, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:07:34 step 1,680,359: avg score (last 20 games) = 17.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:07:44 step 1,683,123: avg score (last 20 games) = 16.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:07:52 step 1,685,303: avg score (last 20 games) = 16.8, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:08:04 step 1,688,642: avg score (last 20 games) = 16.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:08:16 step 1,691,730: avg score (last 20 games) = 16.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:08:23 step 1,693,826: avg score (last 20 games) = 16.6, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:08:32 step 1,696,165: avg score (last 20 games) = 16.6, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:08:41 step 1,698,244: avg score (last 20 games) = 16.7, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:08:47 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_1700000.pt
+2026-11-28 04:08:47 progress: step 1,700,000/2,000,000 (85.0%) | 270 steps/sec (last 25000) | training=True | games=609 | ETA 0.3 h
+2026-11-28 04:08:49 step 1,700,498: avg score (last 20 games) = 16.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:08:57 step 1,702,616: avg score (last 20 games) = 17.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:09:07 step 1,705,212: avg score (last 20 games) = 17.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:09:16 step 1,707,467: avg score (last 20 games) = 17.3, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:09:27 step 1,710,253: avg score (last 20 games) = 17.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:09:35 step 1,712,289: avg score (last 20 games) = 17.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:09:44 step 1,714,703: avg score (last 20 games) = 17.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:09:52 step 1,716,976: avg score (last 20 games) = 17.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:10:02 step 1,719,449: avg score (last 20 games) = 17.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:10:10 step 1,721,521: avg score (last 20 games) = 17.5, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:10:20 step 1,724,245: avg score (last 20 games) = 17.5, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:10:23 progress: step 1,725,000/2,000,000 (86.2%) | 261 steps/sec (last 25000) | training=True | games=620 | ETA 0.3 h
+2026-11-28 04:10:31 step 1,726,976: avg score (last 20 games) = 17.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:10:40 step 1,729,454: avg score (last 20 games) = 17.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:10:49 step 1,731,738: avg score (last 20 games) = 17.6, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:10:59 step 1,734,471: avg score (last 20 games) = 17.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:11:08 step 1,736,753: avg score (last 20 games) = 17.8, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:11:18 step 1,739,422: avg score (last 20 games) = 17.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:11:27 step 1,741,489: avg score (last 20 games) = 17.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:11:37 step 1,744,163: avg score (last 20 games) = 17.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:11:47 step 1,746,746: avg score (last 20 games) = 17.8, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:11:56 step 1,749,015: avg score (last 20 games) = 17.7, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:12:00 progress: step 1,750,000/2,000,000 (87.5%) | 257 steps/sec (last 25000) | training=True | games=630 | ETA 0.3 h
+2026-11-28 04:12:07 step 1,751,800: avg score (last 20 games) = 17.6, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:12:15 step 1,753,948: avg score (last 20 games) = 17.8, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:12:24 step 1,756,020: avg score (last 20 games) = 18.0, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:12:32 step 1,758,168: avg score (last 20 games) = 18.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:12:43 step 1,761,190: avg score (last 20 games) = 17.8, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:12:50 step 1,763,295: avg score (last 20 games) = 17.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:12:59 step 1,765,742: avg score (last 20 games) = 17.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:13:06 step 1,767,734: avg score (last 20 games) = 18.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:13:15 step 1,770,009: avg score (last 20 games) = 18.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:13:24 step 1,772,382: avg score (last 20 games) = 18.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:13:34 progress: step 1,775,000/2,000,000 (88.8%) | 267 steps/sec (last 25000) | training=True | games=640 | ETA 0.2 h
+2026-11-28 04:13:37 step 1,775,804: avg score (last 20 games) = 17.8, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:13:46 step 1,778,176: avg score (last 20 games) = 17.8, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:13:54 step 1,780,245: avg score (last 20 games) = 17.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:14:01 step 1,782,234: avg score (last 20 games) = 18.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:14:09 step 1,784,313: avg score (last 20 games) = 18.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:14:20 step 1,786,966: avg score (last 20 games) = 18.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:14:33 step 1,790,644: avg score (last 20 games) = 18.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:14:44 step 1,793,704: avg score (last 20 games) = 18.0, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:14:53 step 1,795,931: avg score (last 20 games) = 18.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:15:01 step 1,798,243: avg score (last 20 games) = 18.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:15:08 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_1800000.pt
+2026-11-28 04:15:08 progress: step 1,800,000/2,000,000 (90.0%) | 267 steps/sec (last 25000) | training=True | games=650 | ETA 0.2 h
+2026-11-28 04:15:11 step 1,800,930: avg score (last 20 games) = 17.8, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:15:20 step 1,803,520: avg score (last 20 games) = 17.7, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:15:30 step 1,806,165: avg score (last 20 games) = 17.3, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:15:39 step 1,808,587: avg score (last 20 games) = 17.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:15:49 step 1,811,358: avg score (last 20 games) = 17.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:15:59 step 1,814,124: avg score (last 20 games) = 17.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:16:08 step 1,816,488: avg score (last 20 games) = 17.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:16:18 step 1,819,170: avg score (last 20 games) = 16.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:16:26 step 1,821,275: avg score (last 20 games) = 16.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:16:34 step 1,823,663: avg score (last 20 games) = 16.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:16:39 progress: step 1,825,000/2,000,000 (91.2%) | 272 steps/sec (last 25000) | training=True | games=660 | ETA 0.2 h
+2026-11-28 04:16:42 step 1,825,673: avg score (last 20 games) = 17.5, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:16:52 step 1,828,403: avg score (last 20 games) = 17.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:17:04 step 1,831,591: avg score (last 20 games) = 17.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:17:12 step 1,833,912: avg score (last 20 games) = 16.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:17:21 step 1,836,325: avg score (last 20 games) = 16.6, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:17:30 step 1,838,641: avg score (last 20 games) = 16.8, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:17:39 step 1,841,084: avg score (last 20 games) = 16.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:17:47 step 1,843,292: avg score (last 20 games) = 17.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:18:01 step 1,847,098: avg score (last 20 games) = 16.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:18:10 step 1,849,430: avg score (last 20 games) = 16.6, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:18:12 progress: step 1,850,000/2,000,000 (92.5%) | 270 steps/sec (last 25000) | training=True | games=670 | ETA 0.2 h
+2026-11-28 04:18:18 step 1,851,581: avg score (last 20 games) = 17.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:18:25 step 1,853,666: avg score (last 20 games) = 17.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:18:33 step 1,855,739: avg score (last 20 games) = 17.6, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:18:41 step 1,857,786: avg score (last 20 games) = 17.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:18:50 step 1,860,080: avg score (last 20 games) = 17.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:19:04 step 1,863,800: avg score (last 20 games) = 17.8, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:19:14 step 1,866,160: avg score (last 20 games) = 17.8, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:19:22 step 1,868,286: avg score (last 20 games) = 18.0, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:19:32 step 1,870,880: avg score (last 20 games) = 17.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:19:41 step 1,873,270: avg score (last 20 games) = 17.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:19:49 progress: step 1,875,000/2,000,000 (93.8%) | 258 steps/sec (last 25000) | training=True | games=680 | ETA 0.1 h
+2026-11-28 04:19:57 step 1,877,290: avg score (last 20 games) = 17.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:20:04 step 1,879,279: avg score (last 20 games) = 17.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:20:12 step 1,881,541: avg score (last 20 games) = 17.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:20:21 step 1,883,982: avg score (last 20 games) = 18.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:20:29 step 1,886,055: avg score (last 20 games) = 18.3, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:20:38 step 1,888,446: avg score (last 20 games) = 18.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:20:46 step 1,890,733: avg score (last 20 games) = 18.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:20:54 step 1,892,884: avg score (last 20 games) = 18.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:21:07 step 1,896,427: avg score (last 20 games) = 18.7, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:21:16 step 1,898,816: avg score (last 20 games) = 18.6, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:21:21 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_1900000.pt
+2026-11-28 04:21:21 progress: step 1,900,000/2,000,000 (95.0%) | 272 steps/sec (last 25000) | training=True | games=690 | ETA 0.1 h
+2026-11-28 04:21:27 step 1,901,723: avg score (last 20 games) = 18.3, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:21:39 step 1,905,084: avg score (last 20 games) = 17.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:21:47 step 1,907,072: avg score (last 20 games) = 17.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:21:56 step 1,909,686: avg score (last 20 games) = 17.8, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:22:04 step 1,911,759: avg score (last 20 games) = 17.9, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:22:14 step 1,914,433: avg score (last 20 games) = 18.0, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:22:23 step 1,916,926: avg score (last 20 games) = 18.0, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:22:33 step 1,919,772: avg score (last 20 games) = 17.8, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:22:40 step 1,921,846: avg score (last 20 games) = 18.0, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:22:48 step 1,923,937: avg score (last 20 games) = 18.0, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:22:52 progress: step 1,925,000/2,000,000 (96.2%) | 273 steps/sec (last 25000) | training=True | games=700 | ETA 0.1 h
+2026-11-28 04:22:58 step 1,926,464: avg score (last 20 games) = 18.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:23:06 step 1,928,753: avg score (last 20 games) = 18.3, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:23:15 step 1,931,133: avg score (last 20 games) = 18.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:23:26 step 1,934,333: avg score (last 20 games) = 18.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:23:36 step 1,936,733: avg score (last 20 games) = 18.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:23:44 step 1,938,916: avg score (last 20 games) = 18.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:23:51 step 1,940,948: avg score (last 20 games) = 18.3, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:24:02 step 1,943,703: avg score (last 20 games) = 18.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:24:12 step 1,946,319: avg score (last 20 games) = 18.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:24:21 step 1,948,519: avg score (last 20 games) = 18.1, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:24:27 progress: step 1,950,000/2,000,000 (97.5%) | 264 steps/sec (last 25000) | training=True | games=710 | ETA 0.1 h
+2026-11-28 04:24:32 step 1,951,230: avg score (last 20 games) = 18.3, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:24:40 step 1,953,376: avg score (last 20 games) = 18.6, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:24:49 step 1,955,748: avg score (last 20 games) = 18.6, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:24:57 step 1,957,862: avg score (last 20 games) = 18.6, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:25:07 step 1,960,582: avg score (last 20 games) = 18.4, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:25:15 step 1,962,692: avg score (last 20 games) = 18.6, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:25:24 step 1,965,004: avg score (last 20 games) = 18.6, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:25:32 step 1,967,244: avg score (last 20 games) = 18.6, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:25:42 step 1,969,498: avg score (last 20 games) = 18.6, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:25:53 step 1,972,443: avg score (last 20 games) = 18.2, epsilon = 0.01, 268 steps/sec
+2026-11-28 04:26:03 progress: step 1,975,000/2,000,000 (98.8%) | 260 steps/sec (last 25000) | training=True | games=720 | ETA 0.0 h
+2026-11-28 04:26:03 step 1,975,039: avg score (last 20 games) = 18.1, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:26:12 step 1,977,182: avg score (last 20 games) = 18.2, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:26:22 step 1,979,876: avg score (last 20 games) = 18.1, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:26:31 step 1,982,241: avg score (last 20 games) = 18.0, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:26:39 step 1,984,230: avg score (last 20 games) = 18.1, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:26:47 step 1,986,357: avg score (last 20 games) = 18.1, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:26:57 step 1,988,807: avg score (last 20 games) = 18.1, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:27:10 step 1,992,086: avg score (last 20 games) = 18.1, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:27:22 step 1,995,196: avg score (last 20 games) = 18.1, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:27:33 step 1,997,893: avg score (last 20 games) = 17.9, epsilon = 0.01, 267 steps/sec
+2026-11-28 04:27:41 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\checkpoint_2000000.pt
+2026-11-28 04:27:41 progress: step 2,000,000/2,000,000 (100.0%) | 254 steps/sec (last 25000) | training=True | games=730 | ETA 0.0 h
+2026-11-28 04:27:41 Saved C:\Users\krosh\ari510-lab4-dqn\results\pong\final.pt
+2026-11-28 04:27:41 Done! 2000000 steps in 2.08 h
